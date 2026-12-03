@@ -96,8 +96,10 @@
 </head>
 
 
-<body>
-    <header class="navbar-fixed">
+
+<body class="home-cover-page" style="--landing-image: url(&#34;/medias/banner/0.jpg&#34;)">
+    
+<header class="navbar-fixed">
     <nav id="headNav" class="bg-color nav-transparent">
         <div id="navContainer" class="nav-wrapper container">
             <div class="brand-logo">
@@ -126,33 +128,22 @@
   
   <li class="hide-on-med-and-down nav-item">
     
-    <a href="/tags" class="waves-effect waves-light">
+    <a href="/archives/" class="waves-effect waves-light">
       
-      <i class="fas fa-tags" style="zoom: 0.6;"></i>
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
       
-      <span>标签</span>
+      <span>文章</span>
     </a>
     
   </li>
   
   <li class="hide-on-med-and-down nav-item">
     
-    <a href="/categories" class="waves-effect waves-light">
-      
-      <i class="fas fa-bookmark" style="zoom: 0.6;"></i>
-      
-      <span>分类</span>
-    </a>
-    
-  </li>
-  
-  <li class="hide-on-med-and-down nav-item">
-    
-    <a href="/qsl" class="waves-effect waves-light">
+    <a href="/qsl/" class="waves-effect waves-light">
       
       <i class="fas fa-tower-broadcast" style="zoom: 0.6;"></i>
       
-      <span>QSL</span>
+      <span>通联日志</span>
     </a>
     
   </li>
@@ -174,7 +165,7 @@
       
       <i class="fas fa-address-book" style="zoom: 0.6;"></i>
       
-      <span>友情链接</span>
+      <span>友链</span>
     </a>
     
   </li>
@@ -221,33 +212,22 @@
         
         <li class="m-nav-item">
 	  
-		<a href="/tags" class="waves-effect waves-light">
+		<a href="/archives/" class="waves-effect waves-light">
 			
-			    <i class="fa-fw fas fa-tags"></i>
+			    <i class="fa-fw fas fa-archive"></i>
 			
-			标签
+			文章
 		</a>
           
         </li>
         
         <li class="m-nav-item">
 	  
-		<a href="/categories" class="waves-effect waves-light">
-			
-			    <i class="fa-fw fas fa-bookmark"></i>
-			
-			分类
-		</a>
-          
-        </li>
-        
-        <li class="m-nav-item">
-	  
-		<a href="/qsl" class="waves-effect waves-light">
+		<a href="/qsl/" class="waves-effect waves-light">
 			
 			    <i class="fa-fw fas fa-tower-broadcast"></i>
 			
-			QSL
+			通联日志
 		</a>
           
         </li>
@@ -269,7 +249,7 @@
 			
 			    <i class="fa-fw fas fa-address-book"></i>
 			
-			友情链接
+			友链
 		</a>
           
         </li>
@@ -351,986 +331,117 @@
 
     
 
-
-<div class="carousel carousel-slider center index-cover" data-indicators="true" style="margin-top: -64px;">
-    
-
-    <div class="carousel-item  white-text bg-cover about-cover">
-        <div class="container">
-            <div class="row">
-    <div class="col s10 offset-s1 m8 offset-m2 l8 offset-l2">
-        <div class="brand">
-            <div class="title center-align">
-                
-                tukwhy&#39;s blog
-                
-            </div>
-
-            <div class="description center-align">
-                
-                <span id="subtitle"></span>
-                <script src="/libs/typed/typed.js"></script>
-                <script>
-                    var typed = new Typed("#subtitle", {
-                        strings: [ 
-                            
-                                "西郊有密林，助君出重围",
-                            
-                        ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
-                        showCursor: true
-                    });
-                </script>
-                
-            </div>
+<div class="landing-cover">
+    <main class="container blog-index blog-landing landing-layout">
+        <div class="landing-intro">
+            <h1>嗨，我是 <span>tukwhy</span>。</h1>
+            <p>IC Student。这里记实验课踩过的坑、折腾过的设备和网络，也写些摄影与日常。</p>
+            <a class="blog-button blog-button-primary" href="/archives/">读文章 <span aria-hidden="true">→</span></a>
         </div>
-    </div>
-</div>
-
-
-<script>
-    // 每天切换 banner 图.  Switch banner image every day.
-    var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
-    $('.bg-cover').css('background-image', 'url(' + bannerUrl + ')');
-</script>
-<script>
-    
-      var bannerUrl = "/medias/featureimages/" + Math.floor(Math.random() * 24) + '.jpg';
-    
-    $('.bg-cover.about-cover').css('background-image', 'url(' + bannerUrl + ')');
-
-</script>
-
-
-
-            <div class="cover-btns">
-                <a href="#articles" class="waves-effect waves-light btn">
-                    <i class="fa fa-angle-double-down"></i>开始阅读
-                </a>
-
-                
-                    <a href="https://github.com/tukwhy" class="waves-effect waves-light btn" target="_blank">
-                        <i class="fab fa-github-alt"></i>Github
-                    </a>
-                
-            </div>
-            <div class="cover-social-link">
-    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
-        <i class="fab fa-github"></i>
-    </a>
-
-
-
-    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
-        <i class="fas fa-envelope-open"></i>
-    </a>
-
-
-
-
-
-
-
-    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=3256430336" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 3256430336" data-position="top" data-delay="50">
-        <i class="fab fa-qq"></i>
-    </a>
-
-
-
-
-
-
-
-    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" data-tooltip="关注我的B站" data-position="top" data-delay="50">
-        <i class="fa-brands fa-bilibili"></i>
-    </a>
-
-
-
-    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
-        <i class="fas fa-rss"></i>
-    </a>
-
-</div>
-        </div>
-    </div>
-
-    
-</div>
-
-<script>
-    $(function () {
-        let coverSlider = $('.carousel');
-
-        //用户触摸轮播自动 restartPlay 是否生效
-        let initUserPressedOrDraggedActive = false
-
-        //用户触摸轮播自动 restartPlay
-        function initUserPressedOrDragged(instance) {
-            setInterval(() => {
-                if (instance.pressed || instance.dragged) {
-                    // console.log('initUserPressedOrDragged: ',instance.pressed,instance.dragged)
-                    restartPlay()
-                }
-            }, 1000)
-        }
-
-        coverSlider.carousel({
-            duration: Number('120'),
-            fullWidth: true,
-            indicators: 'true' === 'true',
-            onCycleTo() {
-                if (!initUserPressedOrDraggedActive) {
-                    // console.log('initUserPressedOrDraggedActive')
-                    initUserPressedOrDragged(this)
-                    initUserPressedOrDraggedActive = true
-                }
-            },
-        })
-
-        let carouselIntervalId;
-        
-        // Loop to call the next cover article picture.
-        let autoCarousel = function () {
-            carouselIntervalId = setInterval(function () {
-                coverSlider.carousel('next');
-            }, 5000);
-        };
-        autoCarousel();
-        
-
-        function restartPlay() {
-            
-            clearInterval(carouselIntervalId);
-            autoCarousel();
-            
-        };
 
         
-        // prev and next cover post.
-        $('#prev-cover').click(function () {
-            coverSlider.carousel('prev');
-            restartPlay();
-        });
-        $('#next-cover').click(function () {
-            coverSlider.carousel('next');
-            restartPlay();
-        });
+        <section class="landing-contact landing-panel" aria-labelledby="landing-contact-title">
+            <h2 id="landing-contact-title">联系与订阅</h2>
+            <div class="landing-social-links">
+                
+
+    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
+       data-tooltip="访问我的 GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
+    </a>
+
+    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" rel="noopener" aria-label="邮箱"
+       data-tooltip="邮件联系我" data-position="top" data-delay="50">
+        <i class="fas fa-envelope-open" aria-hidden="true"></i><span>邮箱</span>
+    </a>
+
+    <a href="tencent://AddContact/?fromId=50&amp;fromSubId=1&amp;subcmd=all&amp;uin=3256430336" class="tooltipped" target="_blank" rel="noopener" aria-label="QQ"
+       data-tooltip="QQ 联系我" data-position="top" data-delay="50">
+        <i class="fab fa-qq" aria-hidden="true"></i><span>QQ</span>
+    </a>
+
+    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" rel="noopener" aria-label="B 站"
+       data-tooltip="关注我的 B 站" data-position="top" data-delay="50">
+        <i class="fa-brands fa-bilibili" aria-hidden="true"></i><span>B 站</span>
+    </a>
+
+    <a href="/atom.xml" class="tooltipped" target="_blank" rel="noopener" aria-label="RSS"
+       data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss" aria-hidden="true"></i><span>RSS</span>
+    </a>
+
+
+            </div>
+        </section>
         
-    });
-</script>
 
+        
+        <section class="landing-featured" aria-labelledby="landing-featured-title">
+            <h2 id="landing-featured-title">从这里读起</h2>
+            <ul>
+                
+                <li>
+                    <a class="landing-article landing-panel" href="/dse1/">
+                        
+<img class="post-thumbnail" src="/medias/featureimages/13.jpg" alt="" loading="lazy" decoding="async">
 
-
-<main class="content">
-
-    
-
-    <!-- 所有文章卡片 -->
-    <article id="articles" class="container articles">
-        <div class="row article-row">
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/what-is-love/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/16837423/pexels-photo-16837423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="一点关于爱的胡乱思考">
-                            
-                        </div>
+                        <span class="landing-article-copy">
+                            <span class="landing-featured-title">数字系统I实验生存指南</span>
+                            <span class="landing-featured-description">从 Multisim 环境配置到秒表、锁相环的实验记录。</span>
+                        </span>
+                        <span class="landing-article-arrow" aria-hidden="true">→</span>
                     </a>
+                </li>
+                
+                <li>
+                    <a class="landing-article landing-panel" href="/photography/">
+                        
+<img class="post-thumbnail" src="https://images.pexels.com/photos/10900767/pexels-photo-10900767.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="" loading="lazy" decoding="async">
 
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/what-is-love/" class="article-title-link">
-                                <h3 class="article-title">一点关于爱的胡乱思考</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    记录一些胡思乱想
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-11-05
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E7%A2%8E%E7%A2%8E%E5%BF%B5/" class="post-category">
-                                        碎碎念
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/">
-                                        <span class="chip">碎碎念</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/nju-connect/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/24590645/pexels-photo-24590645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="NJU-Connect">
-                            
-                        </div>
+                        <span class="landing-article-copy">
+                            <span class="landing-featured-title">还拍吗</span>
+                            <span class="landing-featured-description">从很少发照片这件事，想想自己为什么还在拍。</span>
+                        </span>
+                        <span class="landing-article-arrow" aria-hidden="true">→</span>
                     </a>
+                </li>
+                
+            </ul>
+        </section>
+        
 
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/nju-connect/" class="article-title-link">
-                                <h3 class="article-title">NJU-Connect</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    改造烂完了的nju新版vpn平台
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-10-08
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E6%8A%98%E8%85%BE/" class="post-category">
-                                        折腾
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E7%BD%91%E7%BB%9C/">
-                                        <span class="chip">网络</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
+        <div class="landing-side">
             
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/26uk/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/38555764/pexels-photo-38555764.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="再别康桥">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/26uk/" class="article-title-link">
-                                <h3 class="article-title">再别康桥</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    关于在剑桥的两周的一点回忆
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-08-31
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E7%A2%8E%E7%A2%8E%E5%BF%B5/" class="post-category">
-                                        碎碎念
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/">
-                                        <span class="chip">碎碎念</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
+            <section class="landing-logbook landing-panel" aria-labelledby="landing-logbook-title">
+                <h2 id="landing-logbook-title">BA4UHT · 通联日志</h2>
+                <p>按呼号、日期、频率或模式查找电台通联记录。</p>
+                <div class="landing-logbook-actions">
+                    <a class="blog-button" href="/qsl/">查通联 <span aria-hidden="true">→</span></a>
+                    
+                    <span>最近通联 <time datetime="2026-10-24">2026-10-24</time></span>
+                    
                 </div>
-            </div>
-              <!-- 隐藏某个文章 -->
+            </section>
             
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/photography/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/10900767/pexels-photo-10900767.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="还拍吗">
-                            
-                        </div>
-                    </a>
 
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/photography/" class="article-title-link">
-                                <h3 class="article-title">还拍吗</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    一点关于摄影的碎碎念
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-06-08
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E7%A2%8E%E7%A2%8E%E5%BF%B5/" class="post-category">
-                                        碎碎念
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/">
-                                        <span class="chip">碎碎念</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/cloud-service2/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/34666834/pexels-photo-34666834.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="依托云服务的NAS配置2">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/cloud-service2/" class="article-title-link">
-                                <h3 class="article-title">依托云服务的NAS配置2</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    解释上一个post提到的有关校园网的若干问题
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-05-23
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E6%8A%98%E8%85%BE/" class="post-category">
-                                        折腾
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/nas/">
-                                        <span class="chip">nas</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                    <a href="/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1/">
-                                        <span class="chip">云服务</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/ysyx-f6/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/12967910/pexels-photo-12967910.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="一生一芯f6 debug艰难历程">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/ysyx-f6/" class="article-title-link">
-                                <h3 class="article-title">一生一芯f6 debug艰难历程</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    一个傻逼bug是如何折磨我一周多的
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-05-07
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E4%B8%80%E7%94%9F%E4%B8%80%E8%8A%AF/" class="post-category">
-                                        一生一芯
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%9E%B6%E6%9E%84/">
-                                        <span class="chip">计算机架构</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                    <a href="/tags/RISC-V/">
-                                        <span class="chip">RISC-V</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/icspa-ai/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/13010687/pexels-photo-13010687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="ICSPA AI避坑指南">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/icspa-ai/" class="article-title-link">
-                                <h3 class="article-title">ICSPA AI避坑指南</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    AI时代下ICS课的PA实验该怎么做
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-04-05
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/NJUCS-Lessons/" class="post-category">
-                                        NJUCS-Lessons
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%9E%B6%E6%9E%84/">
-                                        <span class="chip">计算机架构</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                    <a href="/tags/AI/">
-                                        <span class="chip">AI</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/campus-network1/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/5127679/pexels-photo-5127679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="关于校园网的一点解释">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/campus-network1/" class="article-title-link">
-                                <h3 class="article-title">关于校园网的一点解释</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    解释上一个post提到的有关校园网的若干问题
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-03-16
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E6%8A%98%E8%85%BE/" class="post-category">
-                                        折腾
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E6%A0%A1%E5%9B%AD%E7%BD%91/">
-                                        <span class="chip">校园网</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/cloud-service/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/33109/fall-autumn-red-season.jpg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="依托云服务的NAS配置">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/cloud-service/" class="article-title-link">
-                                <h3 class="article-title">依托云服务的NAS配置</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    简要介绍如何基于云服务完成NAS的内外网部署
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-03-08
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E6%8A%98%E8%85%BE/" class="post-category">
-                                        折腾
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/nas/">
-                                        <span class="chip">nas</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                    <a href="/tags/%E4%BA%91%E6%9C%8D%E5%8A%A1/">
-                                        <span class="chip">云服务</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/qsl-page/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            <img src="https://images.pexels.com/photos/5690912/pexels-photo-5690912.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="responsive-img" alt="QSL模块简介">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/qsl-page/" class="article-title-link">
-                                <h3 class="article-title">QSL模块简介</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    简要介绍博客网站QSL页面配置思路
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2026-02-25
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E6%8A%98%E8%85%BE/" class="post-category">
-                                        折腾
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/blog/">
-                                        <span class="chip">blog</span>
-                                    </a>
-                                    
-                                    
-                                
-                                    
-                                    <a href="/tags/%E6%97%A0%E7%BA%BF%E7%94%B5/">
-                                        <span class="chip">无线电</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/26newyear/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            
-                            <img src="/medias/featureimages/10.jpg" class="responsive-img" alt="西郊有密林，助君出重围">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/26newyear/" class="article-title-link">
-                                <h3 class="article-title">西郊有密林，助君出重围</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    2026新年快乐
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2025-12-30
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E7%A2%8E%E7%A2%8E%E5%BF%B5/" class="post-category">
-                                        碎碎念
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/">
-                                        <span class="chip">碎碎念</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
-            
-             <!-- 隐藏某个文章 -->
-            <div class="article col s12 m12 l6" data-aos="zoom-in">
-                <div class="card horizontal-article-card">
-                    <a href="/dse1/" class="card-image-wrapper">
-                        <div class="card-image">
-                            
-                            
-                            
-                            <img src="/medias/featureimages/13.jpg" class="responsive-img" alt="数字系统I实验生存指南">
-                            
-                        </div>
-                    </a>
-
-                    <div class="card-stacked">
-                        <div class="card-content article-content">
-                            <a href="/dse1/" class="article-title-link">
-                                <h3 class="article-title">数字系统I实验生存指南</h3>
-                            </a>
-                            <div class="summary block-with-text">
-                                
-                                    如何在NJUEE数字系统I实验课程中生存
-                                
-                            </div>
-                        </div>
-
-                        <div class="card-footer">
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2025-12-26
-                                </span>
-                                
-                                <span class="publish-category">
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/NJUEE-Lessons/" class="post-category">
-                                        NJUEE-Lessons
-                                    </a>
-                                    
-                                </span>
-                                
-                            </div>
-
-                            
-                            <div class="article-tags">
-                                
-                                
-                                    
-                                    <a href="/tags/NJUEE/">
-                                        <span class="chip">NJUEE</span>
-                                    </a>
-                                    
-                                    
-                                
-                            </div>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-              <!-- 隐藏某个文章 -->
             
         </div>
-    </article>
-
-</main>
-
-
-<div class="container paging">
-    <div class="row">
-        <div class="col s6 m4 l4">
-            
-            <a class="left btn-floating btn-large disabled">
-                <i class="fas fa-angle-left"></i>
-            </a>
-            
-        </div>
-        <div class="page-info col m4 l4 hide-on-small-only">
-            <div class="center-align b-text-gray">1 / 2</div>
-        </div>
-        <div class="col s6 m4 l4">
-            
-            <a href="/page/2/"
-               class="right btn-floating btn-large waves-effect waves-light bg-color">
-                <i class="fas fa-angle-right"></i>
-            </a>
-            
-        </div>
-    </div>
+    </main>
+    <footer class="container landing-footer">
+        <span>© 2025–2026 tukwhy</span>
+        
+        <a href="https://beian.miit.gov.cn/#/Integrated/recordQuery" target="_blank" rel="noopener">苏ICP备2026010006号</a>
+        
+    </footer>
 </div>
 
 
 
 
-    <footer class="page-footer bg-color">
     
-        <link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
+    <div class="landing-fixed-player">
+        
+<link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
 <style>
     .aplayer .aplayer-lrc p {
         
@@ -1364,98 +475,32 @@
     
     <div class="row">
         <meting-js class="col l8 offset-l2 m10 offset-m1 s12"
-                   server="netease"
-                   type="song"
-                   id="18248324"
+                   
+                   url="https://music.163.com/song/media/outer/url?id=2164306364.mp3"
+                   name="小鸠（After Life After Death）"
+                   artist="浅水ShallowEnd"
+                   
+                   cover="https://p2.music.126.net/acsBPtYguz39tPqjHKenjA==/109951169664553371.jpg"
+                   
+                   
                    fixed='true'
                    autoplay='false'
                    theme='#2563eb'
                    loop='all'
                    order='random'
-                   preload='auto'
+                   preload='none'
                    volume='0.7'
                    list-folded='true'
-        >
-        </meting-js>
+        ></meting-js>
     </div>
 </div>
 
 <script src="/libs/aplayer/APlayer.min.js"></script>
 <script src="/libs/aplayer/Meting.min.js"></script>
 
-    
-
-    <div class="container row center-align"
-         style="margin-bottom: 0px !important;">
-        <div class="col s12 m8 l8 copy-right">
-            Copyright&nbsp;&copy;
-            
-                <span id="year">2025-2026</span>
-            
-            <a href="/about" target="_blank">tukwhy</a>
-            |&nbsp;Powered by&nbsp;<a href="https://hexo.io/" target="_blank">Hexo</a>
-            |&nbsp;Theme&nbsp;<a href="https://github.com/blinkfox/hexo-theme-matery" target="_blank">Matery</a>
-            
-            <br>
-            
-            
-            <!-- 方案 C：访问量由 nginx SSI 在服务端拼入（无 JS、无第三方请求） -->
-            <!--# include virtual="/stats/visit.html" -->
-            <br>
-
-            <!-- 运行天数提醒. -->
-            
-            <br>
-            
-                <span id="icp"><img src="/medias/icp.png"
-                                    style="vertical-align: text-bottom;"/>
-                <a href="https://beian.miit.gov.cn/#/Integrated/recordQuery" target="_blank">苏ICP备2026010006号</a>
-            </span>
-            
-        </div>
-        <div class="col s12 m4 l4 social-link social-statis">
-    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
-        <i class="fab fa-github"></i>
-    </a>
-
-
-
-    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
-        <i class="fas fa-envelope-open"></i>
-    </a>
-
-
-
-
-
-
-
-    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=3256430336" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 3256430336" data-position="top" data-delay="50">
-        <i class="fab fa-qq"></i>
-    </a>
-
-
-
-
-
-
-
-    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" data-tooltip="关注我的B站" data-position="top" data-delay="50">
-        <i class="fa-brands fa-bilibili"></i>
-    </a>
-
-
-
-    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
-        <i class="fas fa-rss"></i>
-    </a>
-
-</div>
     </div>
-</footer>
-
-<div class="progress-bar"></div>
-
+    
+    <div class="progress-bar"></div>
 
     <!-- 搜索遮罩框 -->
 <div id="searchModal" class="modal">

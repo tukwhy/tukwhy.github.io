@@ -57,9 +57,11 @@
 </head>
 
 
+
 <body>
-    <header class="navbar-fixed">
-    <nav id="headNav" class="bg-color nav-transparent">
+    
+<header class="navbar-fixed">
+    <nav id="headNav" class="bg-color" data-solid-nav>
         <div id="navContainer" class="nav-wrapper container">
             <div class="brand-logo">
                 <a href="/" class="waves-effect waves-light">
@@ -87,33 +89,22 @@
   
   <li class="hide-on-med-and-down nav-item">
     
-    <a href="/tags" class="waves-effect waves-light">
+    <a href="/archives/" class="waves-effect waves-light">
       
-      <i class="fas fa-tags" style="zoom: 0.6;"></i>
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
       
-      <span>标签</span>
+      <span>文章</span>
     </a>
     
   </li>
   
   <li class="hide-on-med-and-down nav-item">
     
-    <a href="/categories" class="waves-effect waves-light">
-      
-      <i class="fas fa-bookmark" style="zoom: 0.6;"></i>
-      
-      <span>分类</span>
-    </a>
-    
-  </li>
-  
-  <li class="hide-on-med-and-down nav-item">
-    
-    <a href="/qsl" class="waves-effect waves-light">
+    <a href="/qsl/" class="waves-effect waves-light">
       
       <i class="fas fa-tower-broadcast" style="zoom: 0.6;"></i>
       
-      <span>QSL</span>
+      <span>通联日志</span>
     </a>
     
   </li>
@@ -135,7 +126,7 @@
       
       <i class="fas fa-address-book" style="zoom: 0.6;"></i>
       
-      <span>友情链接</span>
+      <span>友链</span>
     </a>
     
   </li>
@@ -182,33 +173,22 @@
         
         <li class="m-nav-item">
 	  
-		<a href="/tags" class="waves-effect waves-light">
+		<a href="/archives/" class="waves-effect waves-light">
 			
-			    <i class="fa-fw fas fa-tags"></i>
+			    <i class="fa-fw fas fa-archive"></i>
 			
-			标签
+			文章
 		</a>
           
         </li>
         
         <li class="m-nav-item">
 	  
-		<a href="/categories" class="waves-effect waves-light">
-			
-			    <i class="fa-fw fas fa-bookmark"></i>
-			
-			分类
-		</a>
-          
-        </li>
-        
-        <li class="m-nav-item">
-	  
-		<a href="/qsl" class="waves-effect waves-light">
+		<a href="/qsl/" class="waves-effect waves-light">
 			
 			    <i class="fa-fw fas fa-tower-broadcast"></i>
 			
-			QSL
+			通联日志
 		</a>
           
         </li>
@@ -230,7 +210,7 @@
 			
 			    <i class="fa-fw fas fa-address-book"></i>
 			
-			友情链接
+			友链
 		</a>
           
         </li>
@@ -310,203 +290,95 @@
 
 </header>
 
-    <div class="bg-cover pd-header about-cover">
-    <div class="container">
-    <div class="row">
-    <div class="col s10 offset-s1 m8 offset-m2 l8 offset-l2">
-        <div class="brand">
-            <div class="title center-align">
-                
-                tukwhy&#39;s blog
-                
-            </div>
-
-            <div class="description center-align">
-                
-                <span id="subtitle"></span>
-                <script src="/libs/typed/typed.js"></script>
-                <script>
-                    var typed = new Typed("#subtitle", {
-                        strings: [ 
-                            
-                                "西郊有密林，助君出重围",
-                            
-                        ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
-                        showCursor: true
-                    });
-                </script>
-                
-            </div>
+    
+<main id="article-archive" class="content container blog-index archive-directory">
+    <div class="archive-heading">
+        <h1>文章 · 2025 年 10 月</h1>
+        <div class="archive-links">
+            
+            <a href="/archives/">全部文章</a>
+            
+            <a href="/categories/">按分类浏览</a>
+            <a href="/tags/">按标签浏览</a>
         </div>
     </div>
-</div>
 
-
-<script>
-    // 每天切换 banner 图.  Switch banner image every day.
-    var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
-    $('.bg-cover').css('background-image', 'url(' + bannerUrl + ')');
-</script>
-<script>
     
-      var bannerUrl = "/medias/featureimages/" + Math.floor(Math.random() * 24) + '.jpg';
+
     
-    $('.bg-cover.about-cover').css('background-image', 'url(' + bannerUrl + ')');
-
-</script>
-
-
+    <div class="archive-toolbar" data-archive-filters hidden>
+        <div class="archive-topic-buttons" role="group" aria-label="按主题筛选文章">
+            <button type="button" data-archive-topic="" aria-pressed="true">全部</button>
+            
+            <button type="button" data-archive-topic="tinkering" aria-pressed="false">折腾记录</button>
+            
+        </div>
+        <span class="archive-count" data-archive-count role="status">2 篇</span>
     </div>
-</div>
-
-<main class="content">
-
     
 
-    
-
-    <div id="cd-timeline" class="container">
+    <div class="archive-timeline">
         
-        <div class="cd-timeline-block">
-
-            
-            
-            
-            <div class="cd-timeline-img year" data-aos="zoom-in-up">
-                <a href="/archives/2025">2025</a>
-            </div>
-            
-
-            
-            
-            
-            <div class="cd-timeline-img month" data-aos="zoom-in-up">
-                <a href="/archives/2025/10">10</a>
-            </div>
-            
-
-            
-            <div class="cd-timeline-img day" data-aos="zoom-in-up">
-                <span>12</span>
-            </div>
-            <article class="cd-timeline-content" data-aos="fade-up">
-                <div class="article col s12 m6">
-                    <div class="card">
-                        <a href="/fixing-computer-1/">
-                            <div class="card-image">
-                                
-                                
-                                
-                                <img src="/medias/featureimages/4.jpg" class="responsive-img" alt="装机，装机">
-                                
-                                <span class="card-title">装机，装机</span>
-                            </div>
-                        </a>
-                        <div class="card-content article-content">
-                            <div class="summary block-with-text">
-                                
-                                    在IT侠接装机单必有幺蛾子
-                                
-                            </div>
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2025-10-12
-                                </span>
-                                <span class="publish-author">
-                                    
-                                    <i class="fas fa-bookmark fa-fw icon-category"></i>
-                                    
-                                    <a href="/categories/%E4%BF%AE%E7%94%B5%E8%84%91%E6%97%A5%E8%AE%B0/" class="post-category">
-                                    修电脑日记
-                                    </a>
-                                    
-                                    
-                                </span>
-                            </div>
-                        </div>
-
+        <section class="archive-year" data-archive-year aria-labelledby="archive-year-2025">
+            <h2 id="archive-year-2025">2025</h2>
+            <ul class="archive-entries">
+                
+                <li class="archive-entry" data-archive-entry="tinkering">
+                    <a class="archive-card" href="/fixing-computer-1/">
                         
-                        <div class="card-action article-tags">
+<img class="post-thumbnail" src="/medias/featureimages/4.jpg" alt="" loading="lazy" decoding="async">
+
+                        <div class="archive-copy">
+                            <div class="archive-meta">
+                                <time datetime="2025-10-12">10-12</time>
+                                
+                                <span>折腾记录</span>
+                                
+                            </div>
+                            <h3 class="archive-title">装机，装机</h3>
                             
-                            <a href="/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/"><span class="chip bg-color">碎碎念</span></a>
-                            
-                            <a href="/tags/%E7%83%82/"><span class="chip bg-color">烂</span></a>
-                            
-                            <a href="/tags/IT%E4%BE%A0/"><span class="chip bg-color">IT侠</span></a>
-                            
-                            <a href="/tags/%E5%88%AB%E8%B7%9F%E6%88%91%E5%AD%A6/"><span class="chip bg-color">别跟我学</span></a>
+                            <p class="archive-summary">在IT侠接装机单必有幺蛾子</p>
                             
                         </div>
+                    </a>
+                </li>
+                
+                <li class="archive-entry archive-entry-right" data-archive-entry="">
+                    <a class="archive-card" href="/my-hello-world/">
                         
-                    </div>
-                </div>
-            </article>
-        </div>
-        
-        <div class="cd-timeline-block">
+<img class="post-thumbnail" src="/medias/featureimages/3.jpg" alt="" loading="lazy" decoding="async">
 
-            
-            
-
-            
-            
-
-            
-            <div class="cd-timeline-img day" data-aos="zoom-in-up">
-                <span>06</span>
-            </div>
-            <article class="cd-timeline-content" data-aos="fade-up">
-                <div class="article col s12 m6">
-                    <div class="card">
-                        <a href="/my-hello-world/">
-                            <div class="card-image">
-                                
-                                
-                                
-                                <img src="/medias/featureimages/3.jpg" class="responsive-img" alt="Hello World!">
-                                
-                                <span class="card-title">Hello World!</span>
-                            </div>
-                        </a>
-                        <div class="card-content article-content">
-                            <div class="summary block-with-text">
-                                
-                                    关于我的博客
+                        <div class="archive-copy">
+                            <div class="archive-meta">
+                                <time datetime="2025-10-06">10-06</time>
                                 
                             </div>
-                            <div class="publish-info">
-                                <span class="publish-date">
-                                    <i class="far fa-clock fa-fw icon-date"></i>2025-10-06
-                                </span>
-                                <span class="publish-author">
-                                    
-                                    <i class="fas fa-user fa-fw"></i>
-                                    tukwhy
-                                    
-                                </span>
-                            </div>
+                            <h3 class="archive-title">Hello World!</h3>
+                            
+                            <p class="archive-summary">关于我的博客</p>
+                            
                         </div>
-
-                        
-                    </div>
-                </div>
-            </article>
-        </div>
+                    </a>
+                </li>
+                
+            </ul>
+        </section>
         
     </div>
-
 </main>
 
 
+<script src="/js/archive-filter.js" defer></script>
 
 
+
+
+
+    
     <footer class="page-footer bg-color">
     
-        <link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
+        
+<link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
 <style>
     .aplayer .aplayer-lrc p {
         
@@ -540,19 +412,23 @@
     
     <div class="row">
         <meting-js class="col l8 offset-l2 m10 offset-m1 s12"
-                   server="netease"
-                   type="song"
-                   id="18248324"
+                   
+                   url="https://music.163.com/song/media/outer/url?id=2164306364.mp3"
+                   name="小鸠（After Life After Death）"
+                   artist="浅水ShallowEnd"
+                   
+                   cover="https://p2.music.126.net/acsBPtYguz39tPqjHKenjA==/109951169664553371.jpg"
+                   
+                   
                    fixed='true'
                    autoplay='false'
                    theme='#2563eb'
                    loop='all'
                    order='random'
-                   preload='auto'
+                   preload='none'
                    volume='0.7'
                    list-folded='true'
-        >
-        </meting-js>
+        ></meting-js>
     </div>
 </div>
 
@@ -590,48 +466,38 @@
             
         </div>
         <div class="col s12 m4 l4 social-link social-statis">
-    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
-        <i class="fab fa-github"></i>
+
+    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
+       data-tooltip="访问我的 GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github" aria-hidden="true"></i>
     </a>
 
-
-
-    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
-        <i class="fas fa-envelope-open"></i>
+    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" rel="noopener" aria-label="邮箱"
+       data-tooltip="邮件联系我" data-position="top" data-delay="50">
+        <i class="fas fa-envelope-open" aria-hidden="true"></i>
     </a>
 
-
-
-
-
-
-
-    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=3256430336" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 3256430336" data-position="top" data-delay="50">
-        <i class="fab fa-qq"></i>
+    <a href="tencent://AddContact/?fromId=50&amp;fromSubId=1&amp;subcmd=all&amp;uin=3256430336" class="tooltipped" target="_blank" rel="noopener" aria-label="QQ"
+       data-tooltip="QQ 联系我" data-position="top" data-delay="50">
+        <i class="fab fa-qq" aria-hidden="true"></i>
     </a>
 
-
-
-
-
-
-
-    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" data-tooltip="关注我的B站" data-position="top" data-delay="50">
-        <i class="fa-brands fa-bilibili"></i>
+    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" rel="noopener" aria-label="B 站"
+       data-tooltip="关注我的 B 站" data-position="top" data-delay="50">
+        <i class="fa-brands fa-bilibili" aria-hidden="true"></i>
     </a>
 
-
-
-    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
-        <i class="fas fa-rss"></i>
+    <a href="/atom.xml" class="tooltipped" target="_blank" rel="noopener" aria-label="RSS"
+       data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss" aria-hidden="true"></i>
     </a>
 
 </div>
     </div>
 </footer>
 
-<div class="progress-bar"></div>
-
+    
+    <div class="progress-bar"></div>
 
     <!-- 搜索遮罩框 -->
 <div id="searchModal" class="modal">

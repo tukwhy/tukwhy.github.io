@@ -57,8 +57,10 @@
 </head>
 
 
+
 <body>
-    <header class="navbar-fixed">
+    
+<header class="navbar-fixed">
     <nav id="headNav" class="bg-color nav-transparent">
         <div id="navContainer" class="nav-wrapper container">
             <div class="brand-logo">
@@ -87,33 +89,22 @@
   
   <li class="hide-on-med-and-down nav-item">
     
-    <a href="/tags" class="waves-effect waves-light">
+    <a href="/archives/" class="waves-effect waves-light">
       
-      <i class="fas fa-tags" style="zoom: 0.6;"></i>
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
       
-      <span>标签</span>
+      <span>文章</span>
     </a>
     
   </li>
   
   <li class="hide-on-med-and-down nav-item">
     
-    <a href="/categories" class="waves-effect waves-light">
-      
-      <i class="fas fa-bookmark" style="zoom: 0.6;"></i>
-      
-      <span>分类</span>
-    </a>
-    
-  </li>
-  
-  <li class="hide-on-med-and-down nav-item">
-    
-    <a href="/qsl" class="waves-effect waves-light">
+    <a href="/qsl/" class="waves-effect waves-light">
       
       <i class="fas fa-tower-broadcast" style="zoom: 0.6;"></i>
       
-      <span>QSL</span>
+      <span>通联日志</span>
     </a>
     
   </li>
@@ -135,7 +126,7 @@
       
       <i class="fas fa-address-book" style="zoom: 0.6;"></i>
       
-      <span>友情链接</span>
+      <span>友链</span>
     </a>
     
   </li>
@@ -182,33 +173,22 @@
         
         <li class="m-nav-item">
 	  
-		<a href="/tags" class="waves-effect waves-light">
+		<a href="/archives/" class="waves-effect waves-light">
 			
-			    <i class="fa-fw fas fa-tags"></i>
+			    <i class="fa-fw fas fa-archive"></i>
 			
-			标签
+			文章
 		</a>
           
         </li>
         
         <li class="m-nav-item">
 	  
-		<a href="/categories" class="waves-effect waves-light">
-			
-			    <i class="fa-fw fas fa-bookmark"></i>
-			
-			分类
-		</a>
-          
-        </li>
-        
-        <li class="m-nav-item">
-	  
-		<a href="/qsl" class="waves-effect waves-light">
+		<a href="/qsl/" class="waves-effect waves-light">
 			
 			    <i class="fa-fw fas fa-tower-broadcast"></i>
 			
-			QSL
+			通联日志
 		</a>
           
         </li>
@@ -230,7 +210,7 @@
 			
 			    <i class="fa-fw fas fa-address-book"></i>
 			
-			友情链接
+			友链
 		</a>
           
         </li>
@@ -785,9 +765,11 @@
 
 
 
+    
     <footer class="page-footer bg-color">
     
-        <link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
+        
+<link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
 <style>
     .aplayer .aplayer-lrc p {
         
@@ -821,19 +803,23 @@
     
     <div class="row">
         <meting-js class="col l8 offset-l2 m10 offset-m1 s12"
-                   server="netease"
-                   type="song"
-                   id="18248324"
+                   
+                   url="https://music.163.com/song/media/outer/url?id=2164306364.mp3"
+                   name="小鸠（After Life After Death）"
+                   artist="浅水ShallowEnd"
+                   
+                   cover="https://p2.music.126.net/acsBPtYguz39tPqjHKenjA==/109951169664553371.jpg"
+                   
+                   
                    fixed='true'
                    autoplay='false'
                    theme='#2563eb'
                    loop='all'
                    order='random'
-                   preload='auto'
+                   preload='none'
                    volume='0.7'
                    list-folded='true'
-        >
-        </meting-js>
+        ></meting-js>
     </div>
 </div>
 
@@ -871,48 +857,38 @@
             
         </div>
         <div class="col s12 m4 l4 social-link social-statis">
-    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
-        <i class="fab fa-github"></i>
+
+    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
+       data-tooltip="访问我的 GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github" aria-hidden="true"></i>
     </a>
 
-
-
-    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
-        <i class="fas fa-envelope-open"></i>
+    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" rel="noopener" aria-label="邮箱"
+       data-tooltip="邮件联系我" data-position="top" data-delay="50">
+        <i class="fas fa-envelope-open" aria-hidden="true"></i>
     </a>
 
-
-
-
-
-
-
-    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=3256430336" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 3256430336" data-position="top" data-delay="50">
-        <i class="fab fa-qq"></i>
+    <a href="tencent://AddContact/?fromId=50&amp;fromSubId=1&amp;subcmd=all&amp;uin=3256430336" class="tooltipped" target="_blank" rel="noopener" aria-label="QQ"
+       data-tooltip="QQ 联系我" data-position="top" data-delay="50">
+        <i class="fab fa-qq" aria-hidden="true"></i>
     </a>
 
-
-
-
-
-
-
-    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" data-tooltip="关注我的B站" data-position="top" data-delay="50">
-        <i class="fa-brands fa-bilibili"></i>
+    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" rel="noopener" aria-label="B 站"
+       data-tooltip="关注我的 B 站" data-position="top" data-delay="50">
+        <i class="fa-brands fa-bilibili" aria-hidden="true"></i>
     </a>
 
-
-
-    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
-        <i class="fas fa-rss"></i>
+    <a href="/atom.xml" class="tooltipped" target="_blank" rel="noopener" aria-label="RSS"
+       data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss" aria-hidden="true"></i>
     </a>
 
 </div>
     </div>
 </footer>
 
-<div class="progress-bar"></div>
-
+    
+    <div class="progress-bar"></div>
 
     <!-- 搜索遮罩框 -->
 <div id="searchModal" class="modal">
