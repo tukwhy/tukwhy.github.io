@@ -38,6 +38,7 @@
 
 
 
+
     <link rel="stylesheet" href="/libs/tocbot/tocbot.css">
     <link rel="stylesheet" href="/css/post.css">
 
@@ -355,7 +356,7 @@
                 
                 <div class="post-date info-break-policy">
                     <i class="far fa-calendar-check fa-fw"></i>更新日期:&nbsp;&nbsp;
-                    2026-10-28
+                    2026-12-06
                 </div>
                 
 
@@ -444,7 +445,7 @@
 <h4 id="按键状态机"><a href="#按键状态机" class="headerlink" title="按键状态机"></a>按键状态机</h4><p>按照理论课上讲的，其实就是一个Mealy型的时序逻辑电路。但是由于有四个输入，我觉得工作量有一点点大，因此采用计数器实现状态机。将按键的输入作为时钟信号（不用担心抖动，因为逻辑门的时延已经帮我们做过去抖了），将非顺序转换的状态使用置数和清零功能进行跳转，顺序转换的状态使用正向计数功能。由于置数和清零都需要异步，我只找到了一个符合条件的计数器74MP193。注意该模块反向计数功能不使用时反向计数时钟信号需要输入高电平。</p>
 <h4 id="动态刷新数码管"><a href="#动态刷新数码管" class="headerlink" title="动态刷新数码管"></a>动态刷新数码管</h4><p>思路是产生四位计数序列，四个状态分别控制一个数码管的选通，同时控制四个多路选择器输出对应数码管需要显示的数字的四位BCD码，然后交给74MP49进行译码输出到数码管。</p>
 <p>两个注意点。其一是使用计数器进行计数时会产生奇妙的时延bug，参考学长的方案使用CNTR_4BIN_AS产生计数序列可以解决。其二是74MP49的BI输入高电平才能正常工作，原因是BI是低电平有效的禁止位，相当于高电平有效的使能位。</p>
-<h3 id="锁相环测试"><a href="#锁相环测试" class="headerlink" title="锁相环测试"></a>锁相环测试</h3><p>验证性实验，如果原理看不懂请参见<a target="_blank" rel="noopener" href="https://loveapple.icu/PLL-intro/">另一位学长的博客</a>，其他就提两点。</p>
+<h3 id="锁相环测试"><a href="#锁相环测试" class="headerlink" title="锁相环测试"></a>锁相环测试</h3><p>验证性实验，如果原理看不懂请参见<a target="_blank" rel="noopener" href="https://loveapple.space/blog/PLL-intro/">另一位学长的博客</a>，其他就提两点。</p>
 <p>1、基本锁相测试的时候记得把3,4,脚之间连起来形成反馈回路。</p>
 <p>2、倍频电路中同步的范围需要包含倍频后的信号频率而不是倍频之前的。</p>
 <h3 id="占空比测量仪"><a href="#占空比测量仪" class="headerlink" title="占空比测量仪"></a>占空比测量仪</h3><h4 id="计数器"><a href="#计数器" class="headerlink" title="计数器"></a>计数器</h4><p>使用74MP160级联即可。注意不要复用分频用的计数器，会有莫名其妙的错误。计数结束不用清零，否则异步的清零会导致在脉冲信号下先被清零后被送数，让其循环计数即可，或者使用同步置数置零也可。</p>
