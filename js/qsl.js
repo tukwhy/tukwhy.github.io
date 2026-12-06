@@ -13,6 +13,7 @@
     const endInput = page.querySelector('#date-end');
     const sortInput = page.querySelector('#qsl-sort');
     const body = page.querySelector('#qsl-table-body');
+    const results = page.querySelector('#qsl-results-summary');
     const count = page.querySelector('#displayed-count');
     const context = page.querySelector('#qsl-result-context');
     const historyCaption = page.querySelector('#qsl-history-caption');
@@ -20,8 +21,12 @@
     const dateError = page.querySelector('#qsl-date-error');
     const empty = page.querySelector('#qsl-empty');
     const emptyDescription = page.querySelector('#qsl-empty-description');
+    const pagination = page.querySelectorAll('.qsl-pagination');
+    const pageStatus = page.querySelector('#qsl-page-status');
     const collator = new Intl.Collator('zh-CN', { numeric: true, sensitivity: 'base' });
+    const pageSize = 20;
     let exactCallsign = '';
+    let currentPage = 1;
 
     const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, character => ({
         '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -73,7 +78,7 @@
         });
     }
 
-    function render() {
+    function render(requestedPage = 1, printAll = false) {
         [startInput, endInput].forEach(input => {
             page.querySelector(`[data-date-display="${input.id}"]`).textContent = input.value ? input.value.replace(/-/g, '.') : 'yyyy.mm.dd';
             input.parentElement.classList.toggle('has-value', Boolean(input.value));
@@ -93,7 +98,20 @@
                 (!endInput.value || log.date <= endInput.value);
         }).sort(compareLogs);
 
-        body.innerHTML = filtered.map(renderRow).join('');
+        const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+        currentPage = Math.min(Math.max(1, requestedPage), pageCount);
+        const offset = (currentPage - 1) * pageSize;
+        const visible = printAll ? filtered : filtered.slice(offset, offset + pageSize);
+        body.innerHTML = visible.map(renderRow).join('');
+        const pageLabel = `第 ${currentPage} / ${pageCount} 页`;
+        pagination.forEach(control => {
+            control.hidden = pageCount === 1;
+            control.querySelector('[data-page-step="-1"]').disabled = currentPage === 1;
+            control.querySelector('[data-page-step="1"]').disabled = currentPage === pageCount;
+            control.querySelector('[data-page-number]').textContent = pageLabel;
+        });
+        pageStatus.textContent = pageCount > 1 ? `，${pageLabel}` : '';
+
         count.textContent = filtered.length;
         context.textContent = exactCallsign ? ` · ${exactCallsign} 的全部通联` : (filtered.length !== logs.length ? ` / 全部 ${logs.length} 条` : '');
         empty.hidden = filtered.length !== 0;
@@ -116,9 +134,9 @@
         updateSortHeaders();
     }
 
-    function resetFilters() {
-        exactCallsign = '';
-        callsignInput.value = '';
+    function resetFilters(callsign = '') {
+        exactCallsign = callsign;
+        callsignInput.value = callsign;
         frequencyInput.value = '';
         modeInput.value = '';
         startInput.value = '';
@@ -140,7 +158,7 @@
         if (exactCallsign) exactCallsign = '';
         render();
     }));
-    sortInput.addEventListener('change', render);
+    sortInput.addEventListener('change', () => render());
     [startInput, endInput].forEach(input => {
         input.addEventListener('input', () => {
             exactCallsign = '';
@@ -163,11 +181,13 @@
         const button = event.target.closest('button');
         if (!button || !page.contains(button)) return;
         if (button.hasAttribute('data-reset')) resetFilters();
+        if (button.dataset.pageStep) {
+            render(currentPage + Number(button.dataset.pageStep));
+            if (event.detail === 0) results.focus({ preventScroll: true });
+            results.scrollIntoView({ block: 'start', behavior: 'auto' });
+        }
         if (button.dataset.callsign) {
-            resetFilters();
-            exactCallsign = button.dataset.callsign.toUpperCase();
-            callsignInput.value = exactCallsign;
-            render();
+            resetFilters(button.dataset.callsign.toUpperCase());
             // Keep the history context in view and give keyboard users a stable focus target.
             if (event.detail === 0) callsignInput.focus({ preventScroll: true });
             page.querySelector('#qsl-logbook-title').scrollIntoView({ block: 'start', behavior: 'auto' });
@@ -180,6 +200,8 @@
         }
     });
 
+    window.addEventListener('beforeprint', () => render(currentPage, true));
+    window.addEventListener('afterprint', () => render(currentPage));
     page.classList.add('qsl-date-enhanced');
     render();
 })();

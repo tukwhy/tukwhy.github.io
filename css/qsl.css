@@ -67,24 +67,22 @@ body.DarkMode .qsl-hero {
 .qsl-station h2 { font-size: 24px; font-weight: 650; letter-spacing: .03em; line-height: 1.3; }
 .qsl-page .qsl-station-location { margin-top: 5px; color: var(--qsl-secondary); font-size: 12px; }
 .qsl-station-location i { margin-right: 4px; color: var(--qsl-muted); }
-.qsl-station-equipment { display: flex; flex-direction: column; gap: 5px; padding-right: 12px; color: var(--qsl-secondary); }
 .qsl-caption { color: var(--qsl-muted); font-size: 11px; }
-.qsl-separator { margin: 0 8px; color: var(--qsl-line); }
 .qsl-station-actions { display: flex; align-items: center; gap: 12px; }
 .qsl-page .qsl-button { display: inline-flex; justify-content: center; align-items: center; gap: 8px; min-height: 40px; padding: 9px 15px; border: 1px solid transparent; border-radius: 7px; background: transparent; color: var(--qsl-secondary); text-decoration: none; font-size: 13px; font-weight: 500; line-height: 20px; white-space: nowrap; transition: background-color .18s ease, border-color .18s ease; }
 .qsl-page .qsl-button i { color: inherit; font-size: 12px; }
 .qsl-page .qsl-button-primary { background: #2563eb; color: #fff; }
 .qsl-page .qsl-button-primary:hover { background: #1d4ed8; }
 .qsl-page .qsl-button-quiet:hover { background: var(--qsl-tint); color: var(--qsl-blue); }
-.qsl-station-footer { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; border-top: 1px solid var(--qsl-line); padding: 12px 0; }
+.qsl-station-footer { border-top: 1px solid var(--qsl-line); padding: 12px 0; }
 .qsl-station-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; color: var(--qsl-muted); font-size: 12px; }
 .qsl-station-stats strong { margin-right: 3px; color: var(--qsl-ink); font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.qsl-station-more { min-width: 0; max-width: 52%; text-align: right; }
+.qsl-station-more { border-top: 1px solid var(--qsl-line); padding: 10px 0 14px; text-align: left; }
 .qsl-station-more summary { display: inline-flex; align-items: center; gap: 10px; min-height: 28px; color: var(--qsl-muted); font-size: 12px; cursor: pointer; list-style: none; }
 .qsl-station-more summary::-webkit-details-marker { display: none; }
 .qsl-station-more summary i { font-size: 9px; transition: transform .15s; }
 .qsl-station-more[open] summary i { transform: rotate(180deg); }
-.qsl-station-more dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; margin: 14px 0 4px; text-align: left; }
+.qsl-station-more dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 24px; margin: 8px 0 0; }
 .qsl-station-more dt { margin-bottom: 4px; color: var(--qsl-muted); font-size: 11px; font-weight: 400; }
 .qsl-station-more dd { margin: 0; color: var(--qsl-secondary); overflow-wrap: anywhere; font-size: 12px; }
 
@@ -121,6 +119,7 @@ body.DarkMode .qsl-page .qsl-date-control:has(input[aria-invalid="true"]) .qsl-d
 .qsl-page .qsl-form-error { margin-top: 10px; color: #b42318; font-size: 12px; }
 .qsl-page .qsl-control[aria-invalid="true"] { border-color: #b42318; }
 .qsl-results-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 15px 28px; }
+#qsl-results-summary { scroll-margin-top: 92px; }
 .qsl-result-count { color: var(--qsl-secondary); font-size: 12px; }
 .qsl-result-count strong { margin: 0 3px; color: var(--qsl-ink); font-size: 14px; font-weight: 600; }
 .qsl-result-context { color: var(--qsl-muted); }
@@ -163,6 +162,12 @@ body.DarkMode .qsl-page .qsl-date-control:has(input[aria-invalid="true"]) .qsl-d
 .qsl-page .qsl-table .qsl-cell-power,
 .qsl-page .qsl-table .qsl-cell-remarks { font-size: 12px; }
 .qsl-mobile-label { display: none; }
+.qsl-pagination { display: flex; align-items: center; justify-content: center; gap: clamp(8px, 2vw, 18px); margin: 12px 28px; padding: 6px 10px; border: 1px solid var(--qsl-line); border-radius: 8px; background: var(--qsl-soft); }
+.qsl-active-filters + .qsl-pagination { margin-top: 0; }
+.qsl-pagination-count { color: var(--qsl-secondary); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.qsl-page .qsl-pagination .qsl-button { min-height: 36px; padding: 6px 10px; border-color: var(--qsl-line); background: var(--qsl-surface); font-size: 12px; }
+.qsl-page .qsl-pagination .qsl-button:enabled:hover { border-color: var(--qsl-blue); background: var(--qsl-tint); color: var(--qsl-blue); }
+.qsl-page .qsl-pagination .qsl-button:disabled { opacity: .45; background: transparent; color: var(--qsl-secondary); cursor: default; }
 .qsl-logbook-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 17px 28px; color: var(--qsl-muted); font-size: 11px; }
 .qsl-logbook-footer i { margin-right: 5px; }
 .qsl-empty { padding: 44px 20px 48px; text-align: center; }
@@ -182,7 +187,6 @@ body.DarkMode .qsl-page .qsl-control[aria-invalid="true"] { border-color: #fda4a
 body.DarkMode .qsl-page input[type="date"] { color-scheme: dark; }
 
 @media (max-width: 1000px) {
-    .qsl-station-equipment { display: none; }
     .qsl-table,
     .qsl-table tbody { display: block; }
     .qsl-table colgroup { display: none; }
@@ -238,13 +242,10 @@ body.DarkMode .qsl-page input[type="date"] { color-scheme: dark; }
     .qsl-station-actions { width: 100%; gap: 8px; }
     .qsl-page .qsl-station-actions .qsl-button { min-height: 36px; padding: 7px 12px; font-size: 12px; }
     .qsl-station-actions .qsl-button-primary { order: -1; }
-    .qsl-station-footer { flex-wrap: wrap; gap: 10px; padding: 12px 0; }
-    .qsl-station-stats { flex: 1; gap: 12px; font-size: 10px; white-space: nowrap; }
+    .qsl-station-stats { gap: 12px; font-size: 10px; white-space: nowrap; }
     .qsl-station-stats strong { font-size: 15px; }
-    .qsl-station-more { max-width: 100%; }
     .qsl-station-more summary { font-size: 10px; gap: 6px; min-height: 25px; }
-    .qsl-station-more[open] { flex-basis: 100%; text-align: left; }
-    .qsl-station-more dl { gap: 12px 18px; }
+    .qsl-station-more dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
     .qsl-logbook-heading { align-items: flex-start; gap: 12px; padding: 20px 18px 16px; }
     .qsl-logbook h2 { font-size: 20px; }
     .qsl-page .qsl-logbook-description { font-size: 11px; max-width: 205px; }
@@ -270,6 +271,7 @@ body.DarkMode .qsl-page input[type="date"] { color-scheme: dark; }
     .qsl-result-count strong { font-size: 13px; }
     .qsl-result-context { display: block; }
     .qsl-page .qsl-active-filters { margin: -3px 18px 13px; }
+    .qsl-pagination { margin-inline: 14px; }
     .qsl-page .qsl-data-row { padding: 15px 13px; }
     .qsl-logbook-footer { justify-content: center; gap: 3px 12px; padding: 10px 18px 18px; font-size: 10px; }
 }
@@ -294,7 +296,7 @@ body.DarkMode .qsl-page input[type="date"] { color-scheme: dark; }
 }
 
 @media print {
-    .qsl-hero, .qsl-station-actions, .qsl-station-more, .qsl-filters, .qsl-sort-control { display: none !important; }
+    .qsl-hero, .qsl-station-actions, .qsl-station-more, .qsl-filters, .qsl-sort-control, .qsl-pagination { display: none !important; }
     .qsl-page { margin-top: 0; }
     .qsl-surface { border: 0; box-shadow: none; }
     .qsl-page .qsl-shell { width: 100%; }
