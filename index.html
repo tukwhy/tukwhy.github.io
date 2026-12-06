@@ -79,6 +79,7 @@
 
 
 
+
     <link rel="stylesheet" href="/libs/tocbot/tocbot.css">
     <link rel="stylesheet" href="/css/post.css">
 
@@ -335,7 +336,10 @@
     <main class="container blog-index blog-landing landing-layout">
         <div class="landing-intro">
             <h1>嗨，我是 <span>tukwhy</span>。</h1>
-            <p>IC Student。这里记实验课踩过的坑、折腾过的设备和网络，也写些摄影与日常。</p>
+            <p class="landing-subtitle">
+                <span class="sr-only">西郊有密林，助君出重围。</span>
+                <span aria-hidden="true"><span id="landing-subtitle">西郊有密林，助君出重围。</span></span>
+            </p>
             <a class="blog-button blog-button-primary" href="/archives/">读文章 <span aria-hidden="true">→</span></a>
         </div>
 
@@ -433,6 +437,27 @@
         <!--# include virtual="/stats/visit.html" -->
     </footer>
 </div>
+
+<script src="/libs/typed/typed.js"></script>
+<script>
+    (() => {
+        if (typeof Typed !== 'function' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const subtitle = document.getElementById('landing-subtitle');
+        const text = subtitle.textContent;
+        subtitle.textContent = '';
+        new Typed(subtitle, {
+            strings: [text],
+            contentType: 'text',
+            startDelay: 300,
+            typeSpeed: 100,
+            backSpeed: 50,
+            loop: true,
+            showCursor: true
+        });
+    })();
+</script>
+
 
 
 

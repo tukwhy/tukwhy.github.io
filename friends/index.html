@@ -4,7 +4,7 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="keywords" content="friends, Can U C it?">
+    <meta name="keywords" content="友链, Can U C it?">
     <meta name="description" content="tukwhy&#39;s blog">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
@@ -17,7 +17,7 @@
     <!-- Global site tag (gtag.js) - Google Analytics -->
 
 
-    <title>friends | Can U C it?</title>
+    <title>友链 | Can U C it?</title>
     <link rel="icon" type="image/png" href="/favicon.png">
     
 
@@ -34,6 +34,9 @@
 <link rel="stylesheet" type="text/css" href="/css/matery.css">
 <link rel="stylesheet" type="text/css" href="/css/my.css">
 <link rel="stylesheet" type="text/css" href="/css/dark.css" media="none" onload="if(media!='all')media='all'">
+
+<link rel="stylesheet" href="/css/friends.css">
+
 
 
 
@@ -61,7 +64,7 @@
 <body>
     
 <header class="navbar-fixed">
-    <nav id="headNav" class="bg-color nav-transparent">
+    <nav id="headNav" class="bg-color" data-solid-nav>
         <div id="navContainer" class="nav-wrapper container">
             <div class="brand-logo">
                 <a href="/" class="waves-effect waves-light">
@@ -290,441 +293,168 @@
 
 </header>
 
-    <div class="bg-cover pd-header about-cover">
-    <div class="container">
-    <div class="row">
-    <div class="col s10 offset-s1 m8 offset-m2 l8 offset-l2">
-        <div class="brand">
-            <div class="title center-align">
-                
-                tukwhy&#39;s blog
-                
-            </div>
-
-            <div class="description center-align">
-                
-                <span id="subtitle"></span>
-                <script src="/libs/typed/typed.js"></script>
-                <script>
-                    var typed = new Typed("#subtitle", {
-                        strings: [ 
-                            
-                                "西郊有密林，助君出重围",
-                            
-                        ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
-                        showCursor: true
-                    });
-                </script>
-                
-            </div>
-        </div>
-    </div>
-</div>
-
-
-<script>
-    // 每天切换 banner 图.  Switch banner image every day.
-    var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
-    $('.bg-cover').css('background-image', 'url(' + bannerUrl + ')');
-</script>
-<script>
     
-      var bannerUrl = "/medias/featureimages/" + Math.floor(Math.random() * 24) + '.jpg';
-    
-    $('.bg-cover.about-cover').css('background-image', 'url(' + bannerUrl + ')');
+<main class="friends-page" aria-labelledby="friends-title" style="--friends-cover: url(&#34;/medias/banner/5.jpg&#34;)">
+    <div class="friends-content">
+        <h1 id="friends-title">友链</h1>
 
-</script>
-
-
-    </div>
-</div>
-<style>
-    .friends-container {
-        margin-top: -100px;
-        margin-bottom: 30px;
-    }
-
-    .friends-container .tag-title {
-        margin-bottom: 10px;
-        color: #3C4858;
-        font-size: 1.75rem;
-        font-weight: 400;
-    }
-
-    .frind-ship img {
-        border-radius: 50%;
-    }
-
-    /* 一下是按钮样式 */
-
-    .frind-ship {
-        padding: 10px 20px;
-    }
-
-    .frind-ship .title {
-        display: flex;
-        align-items: center;
-    }
-
-    .frind-ship .title div {
-        color: #fff;
-        padding-left: 10px;
-    }
-
-    .frind-ship .title img {
-        width: 100px;
-        height: 100px;
-        flex-shrink: 0;
-    }
-
-    .frind-ship .title h1 {
-        padding-bottom: 5px;
-        border-bottom: 2px solid #fff;
-        position: relative;
-        top:-15px;
-        left: 3px;
-    }
-
-    .friend-button {
-        display: flex;
-        justify-content: center;
-        margin-bottom: -27px;
-    }
-
-    .friend-button a {
-        border-radius: 40px;
-    }
-
-    .friend-all .tag-post {
-        margin-bottom: 30px;
-    }
-
-    .button-caution {
-        background-color: #FF4351;
-        border-color: #FF4351;
-        color: #FFF;
-    }
-
-    .button {
-        font-weight: 300;
-        font-size: 16px;
-        font-family: "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
-        text-decoration: none;
-        text-align: center;
-        line-height: 40px;
-        height: 40px;
-        padding: 0 40px;
-        margin: 0;
-        display: inline-block;
-        appearance: none;
-        cursor: pointer;
-        border: none;
-        -webkit-box-sizing: border-box;
-        -moz-box-sizing: border-box;
-        box-sizing: border-box;
-        -webkit-transition-property: all;
-        transition-property: all;
-        -webkit-transition-duration: .3s;
-        transition-duration: .3s;
-    }
-
-    .title {
-        margin-bottom: 0rem !important;
-    }
-
-    .card {
-        margin: 3rem 0 1rem 0 !important;
-    }
-
-    .button-glow.button-caution {
-        -webkit-animation-name: glowing-caution;
-        animation-name: glowing-caution;
-    }
-
-    @-webkit-keyframes glowing-caution {
-        from {
-            -webkit-box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-            box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-        }
-
-        50% {
-            -webkit-box-shadow: 0 0 20px rgba(255, 67, 81, 0.8);
-            box-shadow: 0 0 20px rgba(255, 67, 81, 0.8);
-        }
-
-        to {
-            -webkit-box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-            box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-        }
-    }
-
-    @keyframes glowing-caution {
-        from {
-            -webkit-box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-            box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-        }
-
-        50% {
-            -webkit-box-shadow: 0 0 20px rgba(255, 67, 81, 0.8);
-            box-shadow: 0 0 20px rgba(255, 67, 81, 0.8);
-        }
-
-        to {
-            -webkit-box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-            box-shadow: 0 0 0 rgba(255, 67, 81, 0.3);
-        }
-    }
-
-    .button-caution:hover {
-        background-color: #ff7680;
-        border-color: #ff7680;
-        color: #FFF;
-        text-decoration: none;
-    }
-
-    .frind-card1 {
-        background-image: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
-    }
-
-    .frind-card2 {
-        background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    }
-
-    .frind-card3 {
-        background-image: linear-gradient(to right, #b8cbb8 0%, #b8cbb8 0%, #b465da 0%, #cf6cc9 33%, #ee609c 66%, #ee609c 100%);
-    }
-
-    .frind-card4 {
-        background-image: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
-    }
-
-    .frind-card5 {
-        background-image: linear-gradient(to top, #c471f5 0%, #fa71cd 100%);
-    }
-
-    .frind-card6 {
-        background-image: linear-gradient(to top, #48c6ef 0%, #6f86d6 100%);
-    }
-
-    .frind-card7 {
-        background-image: linear-gradient(to top, #0ba360 0%, #3cba92 100%);
-    }
-
-    .frind-card8 {
-        background-image: linear-gradient(to top, #0c3483 0%, #a2b6df 100%, #6b8cce 100%, #a2b6df 100%);
-    }
-
-    .frind-card9 {
-        background-image: linear-gradient(to right, #ff758c 0%, #ff7eb3 100%);
-    }
-
-    .frind-card10 {
-        background-image: linear-gradient(to top, #f77062 0%, #fe5196 100%);
-    }
-
-    article .card {
-        overflow: visible !important;
-    }
-</style>
-
-<main class="content">
-    <div class="container friends-container">
-        <div class="card">
-            <div class="card-content">
-                <div class="tag-title center-align">
-                    <i class="fas fa-address-book"></i>&nbsp;&nbsp;友情链接
-                </div>
-                <article id="friends-link">
+        
+        <ul class="friends-directory" role="list">
+            
+            <li>
+                <a class="friends-entry" href="https://nest-of-wander-gt3l.vercel.app" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>W</span>
+                        
+                        <img src="https://nest-of-wander-gt3l.vercel.app/images/avatar.jpg" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
+                        
+                    </span>
+                    <span class="friends-name">wander</span>
                     
+                    <span class="friends-description">曾经是一名文青，现在偶尔回望。</span>
                     
-                    <div class="row tags-posts friend-all">
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">nest-of-wander-gt3l.vercel.app</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="friends-entry" href="https://drizzlings.github.io" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>D</span>
                         
+                        <img src="https://drizzlings.github.io/images/touxiang.jpg" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
                         
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card1">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://nest-of-wander-gt3l.vercel.app/images/avatar.jpg" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">wander</h1>
-                                            <p style="position: relative;top: -35px;">曾经是一名文青，现在偶尔回望。</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://nest-of-wander-gt3l.vercel.app" target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card2">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://drizzlings.github.io/images/touxiang.jpg" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">Drizzlings</h1>
-                                            <p style="position: relative;top: -35px;">一个蒟蒻的随想</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://drizzlings.github.io" target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card3">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://loveapple.space/blog/img/machinist.jpg" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">LoveApple</h1>
-                                            <p style="position: relative;top: -35px;">LoveApple14434的主页</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://loveapple.space/" target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card4">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://izumifushimi.github.io/img/zhezhi.jpg" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">izumi</h1>
-                                            <p style="position: relative;top: -35px;">NONE!!!</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://izumifushimi.github.io" target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card5">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://blog.chengxii.dpdns.org/avatar.png" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">skittles</h1>
-                                            <p style="position: relative;top: -35px;">大雪纷飞</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://blog.chengxii.dpdns.org" target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card6">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://20080618.xyz/assets/uploads/a0fe7f5d-a4e6-4176-8cd3-97a2a808899c.webp" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">土豆的记事簿</h1>
-                                            <p style="position: relative;top: -35px;">一颗与世无争的小土豆</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://20080618.xyz/" target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="col s12 m6 l4 friend-div" data-aos="zoom-in-up">
-                            <div class="card frind-card7">
-                                <div class="frind-ship">
-                                    <div class="title">
-                                        <img src="https://lovesherry.me/u/%E6%9C%A8%E5%85%AE/avatar.jpg" alt="img">
-                                        <div>
-                                            <h1 class="friend-name">木兮的博客</h1>
-                                            <p style="position: relative;top: -35px;">山有木兮木有枝</p>
-                                        </div>
-                                    </div>
-                                    <div class="friend-button">
-                                        <a href="https://lovesherry.me/ " target="_blank"
-                                            class="button button-glow button-rounded button-caution">
-                                            前去学习
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                    </div>
+                    </span>
+                    <span class="friends-name">Drizzlings</span>
                     
-                </article>
+                    <span class="friends-description">一个蒟蒻的随想</span>
+                    
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">drizzlings.github.io</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="friends-entry" href="https://loveapple.space/" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>L</span>
+                        
+                        <img src="https://loveapple.space/blog/img/machinist.jpg" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
+                        
+                    </span>
+                    <span class="friends-name">LoveApple</span>
+                    
+                    <span class="friends-description">LoveApple14434的主页</span>
+                    
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">loveapple.space</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="friends-entry" href="https://izumifushimi.github.io" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>I</span>
+                        
+                        <img src="https://izumifushimi.github.io/img/zhezhi.jpg" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
+                        
+                    </span>
+                    <span class="friends-name">izumi</span>
+                    
+                    <span class="friends-description">NONE!!!</span>
+                    
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">izumifushimi.github.io</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="friends-entry" href="https://blog.chengxii.dpdns.org" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>S</span>
+                        
+                        <img src="https://blog.chengxii.dpdns.org/avatar.png" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
+                        
+                    </span>
+                    <span class="friends-name">skittles</span>
+                    
+                    <span class="friends-description">大雪纷飞</span>
+                    
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">blog.chengxii.dpdns.org</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="friends-entry" href="https://20080618.xyz/" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>土</span>
+                        
+                        <img src="https://20080618.xyz/assets/uploads/a0fe7f5d-a4e6-4176-8cd3-97a2a808899c.webp" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
+                        
+                    </span>
+                    <span class="friends-name">土豆的记事簿</span>
+                    
+                    <span class="friends-description">一颗与世无争的小土豆</span>
+                    
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">20080618.xyz</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+            <li>
+                <a class="friends-entry" href="https://lovesherry.me/" target="_blank" rel="noopener noreferrer">
+                    <span class="friends-avatar" aria-hidden="true">
+                        <span>木</span>
+                        
+                        <img src="https://lovesherry.me/u/%E6%9C%A8%E5%85%AE/avatar.jpg" alt="" width="64" height="64" decoding="async" onerror="this.hidden = true">
+                        
+                    </span>
+                    <span class="friends-name">木兮的博客</span>
+                    
+                    <span class="friends-description">山有木兮木有枝</span>
+                    
+                    <span class="friends-destination" aria-hidden="true">
+                        <span class="friends-domain">lovesherry.me</span>
+                        <span class="friends-arrow">↗</span>
+                    </span>
+                </a>
+            </li>
+            
+        </ul>
+        
+
+        
+        <section class="friends-exchange" aria-labelledby="friends-exchange-title">
+            <div>
+                <h2 id="friends-exchange-title">交换友链</h2>
+                <p>请在邮件里附上站点名称、站点网址、头像图片链接和一句简介。</p>
             </div>
-        </div>
+            <div class="friends-exchange-contact">
+                <a class="friends-exchange-mail" href="mailto:whyyy126@126.com?subject=%E4%BA%A4%E6%8D%A2%E5%8F%8B%E9%93%BE&amp;body=%E7%AB%99%E7%82%B9%E5%90%8D%E7%A7%B0%EF%BC%9A%0D%0A%E7%AB%99%E7%82%B9%E7%BD%91%E5%9D%80%EF%BC%9A%0D%0A%E5%A4%B4%E5%83%8F%E5%9B%BE%E7%89%87%E9%93%BE%E6%8E%A5%EF%BC%9A%0D%0A%E4%B8%80%E5%8F%A5%E7%AE%80%E4%BB%8B%EF%BC%9A">发邮件 <span aria-hidden="true">↗</span></a>
+                <span class="friends-exchange-address">whyyy126@126.com</span>
+            </div>
+        </section>
+        
 
         
 
-        <div class="card">
-
-            
-
-            
-
-            
-
-            
-
-            
-
-            
-
-            
-
-        </div>
+        
     </div>
 </main>
-
-<script>
-    $(function () {
-        $('#friends-link').masonry({
-            itemSelector: '.friend-div'
-        });
-    });
-</script>
 
 
     

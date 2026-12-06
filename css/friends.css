@@ -1,0 +1,278 @@
+body:has(> .friends-page) {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+body:has(> .friends-page) > .page-footer {
+    padding: 3px 0;
+}
+
+body:has(> .friends-page) > .page-footer > div > .row:has(> meting-js) {
+    margin-bottom: 0;
+}
+
+body:has(> .friends-page) > .page-footer > .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 58px;
+}
+
+body:has(> .friends-page) > .page-footer .social-statis {
+    margin-top: 0;
+}
+
+body:has(> .friends-page) > .page-footer .copy-right {
+    font-size: .85rem;
+    line-height: 1.45;
+}
+
+body:has(> .friends-page) > .page-footer .copy-right br + br {
+    display: none;
+}
+
+.friends-page {
+    --friends-surface: rgba(19, 51, 65, .89);
+    --friends-border: rgba(177, 217, 226, .32);
+    --friends-ink: #f0f7f8;
+    --friends-muted: #c6d9df;
+    --friends-accent: #b7e5ed;
+    --friends-avatar: #285363;
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+    background-color: #102f3d;
+    background-image: linear-gradient(110deg, rgba(6, 25, 35, .5), rgba(6, 25, 35, .18) 80%),
+                      var(--friends-cover);
+    background-position: center;
+    background-size: cover;
+}
+
+.friends-content {
+    width: min(100% - clamp(32px, 5vw, 100px), clamp(1080px, 70vw, 1560px));
+    margin-inline: auto;
+    padding-block: clamp(32px, 5vh, 72px) clamp(40px, 8vh, 108px);
+}
+
+body.DarkMode .friends-page {
+    --friends-surface: rgba(10, 31, 43, .94);
+    --friends-border: rgba(152, 197, 210, .28);
+    --friends-avatar: #1d3b4a;
+}
+
+.friends-content > #friends-title {
+    margin: 0 0 clamp(22px, 2.25vw, 42px);
+    color: #f8fafc;
+    font-size: clamp(2.5rem, 3.2vw, 4.25rem);
+    font-weight: 700;
+    line-height: 1.08;
+}
+
+.friends-directory {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.friends-entry {
+    --avatar-size: 44px;
+    display: grid;
+    box-sizing: border-box;
+    grid-template:
+        "avatar name" auto
+        "avatar description" auto
+        "avatar destination" auto
+        / var(--avatar-size) minmax(0, 1fr);
+    align-items: center;
+    gap: 2px 14px;
+    height: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--friends-border);
+    border-radius: 13px;
+    background-color: var(--friends-surface);
+    color: var(--friends-ink);
+    text-decoration: none;
+}
+
+.friends-entry:hover {
+    border-color: var(--friends-accent);
+    color: var(--friends-ink);
+}
+
+.friends-entry:focus-visible,
+.friends-exchange-mail:focus-visible {
+    outline: 2px solid var(--friends-accent);
+    outline-offset: 3px;
+}
+
+.friends-avatar {
+    grid-area: avatar;
+    position: relative;
+    display: grid;
+    width: var(--avatar-size);
+    aspect-ratio: 1;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 11px;
+    background: var(--friends-avatar);
+    color: var(--friends-accent);
+    font-size: 1.15rem;
+    font-weight: 650;
+}
+
+.friends-avatar img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.friends-name {
+    grid-area: name;
+    font-size: clamp(1.14rem, 1vw, 1.6rem);
+    font-weight: 650;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.friends-description {
+    grid-area: description;
+    align-self: start;
+    color: var(--friends-muted);
+    font-size: clamp(.94rem, .7vw, 1.12rem);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.friends-destination {
+    grid-area: destination;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--friends-accent);
+    font-size: .84rem;
+}
+
+.friends-domain {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.friends-arrow {
+    flex: none;
+    margin-left: auto;
+    font-size: 1.18rem;
+    line-height: 1;
+}
+
+.friends-empty {
+    color: #f8fafc;
+}
+
+.friends-exchange {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 28px;
+    margin-top: clamp(24px, 3.1vw, 50px);
+    padding: clamp(18px, 2vw, 29px);
+    border: 1px solid var(--friends-border);
+    border-radius: 13px;
+    background-color: var(--friends-surface);
+}
+
+.friends-exchange #friends-exchange-title {
+    margin: 0 0 6px;
+    color: var(--friends-ink);
+    font-size: clamp(1.3rem, 1.35vw, 1.65rem);
+    line-height: 1.25;
+}
+
+.friends-page .friends-exchange p {
+    margin: 0;
+    color: var(--friends-muted);
+    line-height: 1.55;
+}
+
+.friends-exchange-contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+}
+
+.friends-exchange-mail {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    gap: 8px;
+    padding-inline: 14px;
+    border: 1px solid var(--friends-border);
+    border-radius: 8px;
+    background-color: var(--friends-avatar);
+    color: var(--friends-accent);
+    font-weight: 650;
+}
+
+.friends-exchange-mail:hover {
+    border-color: var(--friends-accent);
+}
+
+.friends-exchange-address {
+    color: var(--friends-muted);
+    font-size: .9rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    body:has(> .friends-page) > .page-footer > .container {
+        width: calc(100% - 24px);
+    }
+
+    body:has(> .friends-page) > .page-footer .copy-right {
+        padding-inline: 0;
+    }
+}
+
+@media (min-width: 540px) {
+    .friends-directory {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(16px, 1vw, 26px);
+    }
+
+    .friends-entry {
+        --avatar-size: clamp(50px, 2.55vw, 64px);
+        grid-template:
+            "avatar name" auto
+            "description description" 1fr
+            "destination destination" auto
+            / var(--avatar-size) minmax(0, 1fr);
+        gap: clamp(10px, .58vw, 15px) 15px;
+        min-height: clamp(160px, 8vw, 202px);
+        padding: clamp(17px, 1vw, 26px);
+    }
+
+    .friends-destination {
+        border-top: 1px solid var(--friends-border);
+        padding-top: 9px;
+    }
+}
+
+@media (min-width: 980px) {
+    .friends-page {
+        justify-content: center;
+    }
+
+    .friends-directory {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}

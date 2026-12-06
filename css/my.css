@@ -225,6 +225,10 @@ body.home-cover-page.DarkMode {
     font-size: 1.05rem;
 }
 
+.landing-intro .landing-subtitle {
+    min-height: 1lh;
+}
+
 .landing-panel {
     border: 1px solid var(--blog-border);
     border-radius: var(--radius-card);
