@@ -4,34 +4,6 @@ body:has(> .friends-page) {
     flex-direction: column;
 }
 
-body:has(> .friends-page) > .page-footer {
-    padding: 3px 0;
-}
-
-body:has(> .friends-page) > .page-footer > div > .row:has(> meting-js) {
-    margin-bottom: 0;
-}
-
-body:has(> .friends-page) > .page-footer > .container {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    min-height: 58px;
-}
-
-body:has(> .friends-page) > .page-footer .social-statis {
-    margin-top: 0;
-}
-
-body:has(> .friends-page) > .page-footer .copy-right {
-    font-size: .85rem;
-    line-height: 1.45;
-}
-
-body:has(> .friends-page) > .page-footer .copy-right br + br {
-    display: none;
-}
-
 .friends-page {
     --friends-surface: rgba(19, 51, 65, .89);
     --friends-border: rgba(177, 217, 226, .32);
@@ -231,16 +203,6 @@ body.DarkMode .friends-page {
     color: var(--friends-muted);
     font-size: .9rem;
     overflow-wrap: anywhere;
-}
-
-@media (max-width: 600px) {
-    body:has(> .friends-page) > .page-footer > .container {
-        width: calc(100% - 24px);
-    }
-
-    body:has(> .friends-page) > .page-footer .copy-right {
-        padding-inline: 0;
-    }
 }
 
 @media (min-width: 540px) {
