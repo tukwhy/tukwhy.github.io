@@ -36,6 +36,9 @@
 <link rel="stylesheet" type="text/css" href="/css/dark.css" media="none" onload="if(media!='all')media='all'">
 
 
+<link rel="stylesheet" href="/css/about.css">
+
+
 
 
 
@@ -51,10 +54,10 @@
 
     <script src="/libs/jquery/jquery-3.6.0.min.js"></script>
 
-<meta name="generator" content="Hexo 8.0.0">
-<style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
-<link rel="alternate" href="/atom.xml" title="Can U C it?" type="application/atom+xml">
+<meta name="generator" content="Hexo 8.0.0"><link rel="alternate" href="/atom.xml" title="Can U C it?" type="application/atom+xml">
 <link rel="alternate" href="/rss.xml" title="Can U C it?" type="application/rss+xml">
+
+<style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
 </head>
 
 
@@ -62,7 +65,7 @@
 <body>
     
 <header class="navbar-fixed">
-    <nav id="headNav" class="bg-color nav-transparent">
+    <nav id="headNav" class="bg-color" data-solid-nav>
         <div id="navContainer" class="nav-wrapper container">
             <div class="brand-logo">
                 <a href="/" class="waves-effect waves-light">
@@ -291,267 +294,208 @@
 
 </header>
 
-    <style type="text/css">
-    /* don't remove. */
-    .about-cover {
-        height: 75vh;
-    }
-</style>
+    
 
-<div class="bg-cover pd-header about-cover">
-    <div class="container">
-    <div class="row">
-    <div class="col s10 offset-s1 m8 offset-m2 l8 offset-l2">
-        <div class="brand">
-            <div class="title center-align">
-                
-                tukwhy&#39;s blog
-                
-            </div>
-
-            <div class="description center-align">
-                
-                <span id="subtitle"></span>
-                <script src="/libs/typed/typed.js"></script>
-                <script>
-                    var typed = new Typed("#subtitle", {
-                        strings: [ 
-                            
-                                "西郊有密林，助君出重围",
-                            
-                        ],
-                        startDelay: 300,
-                        typeSpeed: 100,
-                        loop: true,
-                        backSpeed: 50,
-                        showCursor: true
-                    });
-                </script>
-                
-            </div>
+<main class="about-page" aria-labelledby="about-name" data-about-atlas>
+    <div class="about-bio">
+        <div class="about-profile">
+            <img class="about-avatar" src="/medias/avatar.jpg" alt="" width="76" height="76">
+            <h1 id="about-name">tukwhy</h1>
         </div>
-    </div>
-</div>
+        <p class="about-intro">一个苦逼的IC学生。有生活吗？可能有。</p>
 
+        
+        <ul class="about-interests" role="list" aria-label="爱好">
+            
+            <li>修电脑</li>
+            
+            <li>摄影</li>
+            
+            <li>无人机</li>
+            
+            <li>业余无线电</li>
+            
+            <li>航空</li>
+            
+            <li>华语摇滚</li>
+            
+        </ul>
+        
 
-<script>
-    // 每天切换 banner 图.  Switch banner image every day.
-    var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
-    $('.bg-cover').css('background-image', 'url(' + bannerUrl + ')');
-</script>
-<script>
-    
-      var bannerUrl = "/medias/featureimages/" + Math.floor(Math.random() * 24) + '.jpg';
-    
-    $('.bg-cover.about-cover').css('background-image', 'url(' + bannerUrl + ')');
-
-</script>
-
-
-    </div>
-</div>
-
-<main class="content">
-
-    <div id="aboutme" class="container about-container">
-        <div class="card">
-            <div class="card-content">
-                <div class="row">
-                    <div class="post-statis col l4 hide-on-med-and-down" data-aos="zoom-in-right">
-                        
-<div class="statis">
-    <span class="count"><a href="/">16</a></span>
-    <span class="name">文章</span>
-</div>
-
-
-
-<div class="statis">
-    <span class="count"><a href="/categories">7</a></span>
-    <span class="name">分类</span>
-</div>
-
-
-
-<div class="statis">
-    <span class="count"><a href="/tags">19</a></span>
-    <span class="name">标签</span>
-</div>
-
-
-                    </div>
-                    <div class="col s12 m12 l4">
-                        <div class="profile center-align">
-                            <div class="avatar">
-                                <img src="/medias/avatar.jpg" alt="tukwhy"
-                                     class="circle responsive-img avatar-img">
-                            </div>
-                            <div class="author">
-                                <div class="post-statis hide-on-large-only" data-aos="zoom-in-right">
-                                    
-<div class="statis">
-    <span class="count"><a href="/">16</a></span>
-    <span class="name">文章</span>
-</div>
-
-
-
-<div class="statis">
-    <span class="count"><a href="/categories">7</a></span>
-    <span class="name">分类</span>
-</div>
-
-
-
-<div class="statis">
-    <span class="count"><a href="/tags">19</a></span>
-    <span class="name">标签</span>
-</div>
-
-
-                                </div>
-                                <div class="title">tukwhy</div>
-                                <div class="career">IC Student</div>
-                                <div class="social-link hide-on-large-only" data-aos="zoom-in-left">
-                                    
-
-    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
+        
+        <div class="about-links" role="group" aria-label="个人链接">
+            <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
        data-tooltip="访问我的 GitHub" data-position="top" data-delay="50">
-        <i class="fab fa-github" aria-hidden="true"></i>
+        <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
     </a>
 
     <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" rel="noopener" aria-label="邮箱"
        data-tooltip="邮件联系我" data-position="top" data-delay="50">
-        <i class="fas fa-envelope-open" aria-hidden="true"></i>
-    </a>
-
-    <a href="tencent://AddContact/?fromId=50&amp;fromSubId=1&amp;subcmd=all&amp;uin=3256430336" class="tooltipped" target="_blank" rel="noopener" aria-label="QQ"
-       data-tooltip="QQ 联系我" data-position="top" data-delay="50">
-        <i class="fab fa-qq" aria-hidden="true"></i>
+        <i class="fas fa-envelope-open" aria-hidden="true"></i><span>邮箱</span>
     </a>
 
     <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" rel="noopener" aria-label="B 站"
        data-tooltip="关注我的 B 站" data-position="top" data-delay="50">
-        <i class="fa-brands fa-bilibili" aria-hidden="true"></i>
+        <i class="fa-brands fa-bilibili" aria-hidden="true"></i><span>B 站</span>
     </a>
 
     <a href="/atom.xml" class="tooltipped" target="_blank" rel="noopener" aria-label="RSS"
        data-tooltip="RSS 订阅" data-position="top" data-delay="50">
-        <i class="fas fa-rss" aria-hidden="true"></i>
+        <i class="fas fa-rss" aria-hidden="true"></i><span>RSS</span>
     </a>
-
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col l4 hide-on-med-and-down" data-aos="zoom-in-left">
-                        <div class="social-link">
-                            
-
-    <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
-       data-tooltip="访问我的 GitHub" data-position="top" data-delay="50">
-        <i class="fab fa-github" aria-hidden="true"></i>
-    </a>
-
-    <a href="mailto:whyyy126@126.com" class="tooltipped" target="_blank" rel="noopener" aria-label="邮箱"
-       data-tooltip="邮件联系我" data-position="top" data-delay="50">
-        <i class="fas fa-envelope-open" aria-hidden="true"></i>
-    </a>
-
-    <a href="tencent://AddContact/?fromId=50&amp;fromSubId=1&amp;subcmd=all&amp;uin=3256430336" class="tooltipped" target="_blank" rel="noopener" aria-label="QQ"
-       data-tooltip="QQ 联系我" data-position="top" data-delay="50">
-        <i class="fab fa-qq" aria-hidden="true"></i>
-    </a>
-
-    <a href="https://space.bilibili.com/383136936" class="tooltipped" target="_blank" rel="noopener" aria-label="B 站"
-       data-tooltip="关注我的 B 站" data-position="top" data-delay="50">
-        <i class="fa-brands fa-bilibili" aria-hidden="true"></i>
-    </a>
-
-    <a href="/atom.xml" class="tooltipped" target="_blank" rel="noopener" aria-label="RSS"
-       data-tooltip="RSS 订阅" data-position="top" data-delay="50">
-        <i class="fas fa-rss" aria-hidden="true"></i>
-    </a>
-
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="introduction center-align" data-aos="fade-up">一个苦逼的IC学生。有生活吗？可能有。</div>
-
-                
-
-                
-
-                
-                
-<div id="myGallery" class="my-gallery">
-    <div class="title center-align" data-aos="zoom-in-up">
-        <i class="far fa-image"></i>&nbsp;&nbsp;相册
-    </div>
-    <div class="row">
-        
-        
-        <div class="photo col s12 m6 l4" data-aos="fade-up">
-            <div class="img-item" data-src="/medias/galleryimages/0.jpg">
-                <img src="/medias/galleryimages/0.jpg" class="responsive-img">
-            </div>
         </div>
-        
-        <div class="photo col s12 m6 l4" data-aos="fade-up">
-            <div class="img-item" data-src="/medias/galleryimages/1.jpg">
-                <img src="/medias/galleryimages/1.jpg" class="responsive-img">
-            </div>
-        </div>
-        
-        <div class="photo col s12 m6 l4" data-aos="fade-up">
-            <div class="img-item" data-src="/medias/galleryimages/2.jpg">
-                <img src="/medias/galleryimages/2.jpg" class="responsive-img">
-            </div>
-        </div>
-        
-        <div class="photo col s12 m6 l4" data-aos="fade-up">
-            <div class="img-item" data-src="/medias/galleryimages/3.jpg">
-                <img src="/medias/galleryimages/3.jpg" class="responsive-img">
-            </div>
-        </div>
-        
-        <div class="photo col s12 m6 l4" data-aos="fade-up">
-            <div class="img-item" data-src="/medias/galleryimages/4.jpg">
-                <img src="/medias/galleryimages/4.jpg" class="responsive-img">
-            </div>
-        </div>
-        
-        <div class="photo col s12 m6 l4" data-aos="fade-up">
-            <div class="img-item" data-src="/medias/galleryimages/5.jpg">
-                <img src="/medias/galleryimages/5.jpg" class="responsive-img">
-            </div>
-        </div>
-        
         
     </div>
-</div>
 
-<script>
-    $(function () {
-        let animateClass = 'animated pulse';
-        $('#myGallery .photo').hover(function () {
-            $(this).addClass(animateClass);
-        }, function () {
-            $(this).removeClass(animateClass);
-        });
-    });
-</script>
+    
+    
 
-                
-                
-                
-                
-            </div>
-        </div>
+<section class="about-location-map" aria-labelledby="about-map-title">
+    <h2 id="about-map-title">拍过的地方</h2>
+    <div class="about-map-plot">
+        <svg viewBox="2763.9353 1401.6704 267.3135 200.4851" preserveAspectRatio="none" aria-hidden="true">
+            <use class="about-map-land" href="/medias/about-world.svg#land"></use>
+            <use class="about-map-rivers" href="/medias/about-world.svg#rivers"></use>
+        </svg>
+        
+        
+        <button class="about-map-pin" type="button" data-city="about-city-1" aria-controls="about-city-1" aria-pressed="true"
+                aria-label="福州" style="--pin-x: 85.714%; --pin-y: 63.962%">
+            <span class="about-map-dot" aria-hidden="true"></span>
+            <span class="about-map-label" aria-hidden="true">福州</span>
+        </button>
+        
+        
+        
+        <button class="about-map-pin" type="button" data-city="about-city-2" aria-controls="about-city-2" aria-pressed="false"
+                aria-label="南京" style="--pin-x: 83.738%; --pin-y: 29.697%">
+            <span class="about-map-dot" aria-hidden="true"></span>
+            <span class="about-map-label" aria-hidden="true">南京</span>
+        </button>
+        
+        
+        
+        <button class="about-map-pin" type="button" data-city="about-city-3" aria-controls="about-city-3" aria-pressed="false"
+                aria-label="泉州" style="--pin-x: 83.020%; --pin-y: 70.303%">
+            <span class="about-map-dot" aria-hidden="true"></span>
+            <span class="about-map-label" aria-hidden="true">泉州</span>
+        </button>
+        
+        
+        
+        <button class="about-map-pin" type="button" data-city="about-city-4" aria-controls="about-city-4" aria-pressed="false"
+                aria-label="大理" style="--pin-x: 14.286%; --pin-y: 66.603%">
+            <span class="about-map-dot" aria-hidden="true"></span>
+            <span class="about-map-label" aria-hidden="true">大理</span>
+        </button>
+        
+        
+        
+        <button class="about-map-pin" type="button" data-city="about-city-5" aria-controls="about-city-5" aria-pressed="false"
+                aria-label="丽江" style="--pin-x: 14.363%; --pin-y: 59.429%">
+            <span class="about-map-dot" aria-hidden="true"></span>
+            <span class="about-map-label" aria-hidden="true">丽江</span>
+        </button>
+        
+        
+        <span class="about-map-credit">
+            <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a> ·
+            <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> ·
+            <a href="https://www.wikidata.org/" target="_blank" rel="noopener noreferrer">Wikidata</a>
+        </span>
     </div>
+</section>
+
+
+<section class="about-city-gallery" aria-label="城市相册">
+    
+    <div class="about-city-list" role="group" aria-label="选择城市">
+        
+        <button type="button" data-city="about-city-1" aria-controls="about-city-1" aria-pressed="true">福州</button>
+        
+        <button type="button" data-city="about-city-2" aria-controls="about-city-2" aria-pressed="false">南京</button>
+        
+        <button type="button" data-city="about-city-3" aria-controls="about-city-3" aria-pressed="false">泉州</button>
+        
+        <button type="button" data-city="about-city-4" aria-controls="about-city-4" aria-pressed="false">大理</button>
+        
+        <button type="button" data-city="about-city-5" aria-controls="about-city-5" aria-pressed="false">丽江</button>
+        
+    </div>
+    
+
+    <p class="about-gallery-status" role="status"></p>
+    
+    <section id="about-city-1" class="about-city-album" data-city-album aria-labelledby="about-city-1-name">
+        <h2 id="about-city-1-name">福州 <span>· 1 张</span></h2>
+        <div class="about-city-photos">
+            
+            <a class="about-city-photo" href="/medias/galleryimages/0.jpg" aria-label="放大：福州 · 照片 1">
+                <img src="/about/thumbnails/f36764d31b6a26a2.webp" alt="福州 · 照片 1" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            
+        </div>
+    </section>
+    
+    <section id="about-city-2" class="about-city-album" data-city-album aria-labelledby="about-city-2-name" hidden>
+        <h2 id="about-city-2-name">南京 <span>· 1 张</span></h2>
+        <div class="about-city-photos">
+            
+            <a class="about-city-photo" href="/medias/galleryimages/1.jpg" aria-label="放大：南京 · 照片 1">
+                <img src="/about/thumbnails/2674b064a38352df.webp" alt="南京 · 照片 1" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            
+        </div>
+    </section>
+    
+    <section id="about-city-3" class="about-city-album" data-city-album aria-labelledby="about-city-3-name" hidden>
+        <h2 id="about-city-3-name">泉州 <span>· 1 张</span></h2>
+        <div class="about-city-photos">
+            
+            <a class="about-city-photo" href="/medias/galleryimages/2.jpg" aria-label="放大：泉州 · 照片 1">
+                <img src="/about/thumbnails/5c339981e6d813a3.webp" alt="泉州 · 照片 1" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            
+        </div>
+    </section>
+    
+    <section id="about-city-4" class="about-city-album" data-city-album aria-labelledby="about-city-4-name" hidden>
+        <h2 id="about-city-4-name">大理 <span>· 1 张</span></h2>
+        <div class="about-city-photos">
+            
+            <a class="about-city-photo" href="/medias/galleryimages/3.jpg" aria-label="放大：大理 · 照片 1">
+                <img src="/about/thumbnails/abfcc03f60108964.webp" alt="大理 · 照片 1" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            
+        </div>
+    </section>
+    
+    <section id="about-city-5" class="about-city-album" data-city-album aria-labelledby="about-city-5-name" hidden>
+        <h2 id="about-city-5-name">丽江 <span>· 2 张</span></h2>
+        <div class="about-city-photos">
+            
+            <a class="about-city-photo" href="/medias/galleryimages/4.jpg" aria-label="放大：丽江 · 照片 1">
+                <img src="/about/thumbnails/02594bb6d1d4a018.webp" alt="丽江 · 照片 1" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            
+            <a class="about-city-photo" href="/medias/galleryimages/5.jpg" aria-label="放大：丽江 · 照片 2">
+                <img src="/about/thumbnails/e64eecfd5b9aca29.webp" alt="丽江 · 照片 2" width="640" height="360" loading="lazy" decoding="async">
+            </a>
+            
+        </div>
+    </section>
+    
+
+    <dialog class="about-photo-dialog" aria-label="查看大图">
+        <div class="about-photo-dialog-content">
+            <button class="about-photo-close" type="button" aria-label="关闭大图" autofocus>×</button>
+            <img alt="">
+        </div>
+    </dialog>
+</section>
+
+    <script src="/js/about.js" defer></script>
+    
 </main>
 
 

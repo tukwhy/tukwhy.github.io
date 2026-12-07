@@ -1,0 +1,374 @@
+body:has(> .about-page) {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.about-page {
+    --about-ink: var(--text-primary, #0f172a);
+    --about-muted: var(--text-secondary, #475569);
+    --about-accent: #245a99;
+    --about-focus: #245a99;
+    --about-panel: var(--card-bg-light, #fff);
+    --about-border: var(--card-border-light, #cbd5e1);
+    --about-tint: #eef4fa;
+    --about-water: #d9e9f3;
+    --about-land: #f2f4e9;
+    --about-river: #a4c0d0;
+    display: grid;
+    grid-template-areas: 'bio' 'album';
+    width: min(100% - 48px, 1100px);
+    flex: 1 0 auto;
+    align-content: start;
+    align-items: start;
+    gap: 16px clamp(20px, 3vw, 34px);
+    margin-inline: auto;
+    padding-block: clamp(20px, 3.4vw, 46px);
+    color: var(--about-ink);
+}
+
+.about-page:has(> .about-location-map) { grid-template-areas: 'bio' 'map' 'album'; }
+
+body.DarkMode .about-page {
+    --about-ink: #eff4fb;
+    --about-muted: #bbc8d8;
+    --about-accent: #9dc8ff;
+    --about-focus: #9dc8ff;
+    --about-panel: #161e2e;
+    --about-border: #2a374b;
+    --about-tint: #1d2b40;
+    --about-water: #142c41;
+    --about-land: #293b3c;
+    --about-river: #66889b;
+}
+
+.about-bio,
+.about-city-gallery {
+    padding: clamp(16px, 2.4vw, 28px);
+    border: 1px solid var(--about-border);
+    border-radius: 16px;
+    background-color: var(--about-panel);
+    box-shadow: var(--shadow-card);
+}
+
+.about-bio { grid-area: bio; }
+
+.about-bio:only-child {
+    width: min(100%, 380px);
+    justify-self: center;
+}
+
+.about-profile {
+    display: flex;
+    align-items: center;
+    gap: clamp(14px, 2.5vw, 22px);
+}
+
+.about-avatar {
+    width: clamp(50px, 7vw, 68px);
+    height: clamp(50px, 7vw, 68px);
+    flex: none;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-profile h1 {
+    margin: 0;
+    color: var(--about-ink);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 720;
+    line-height: 1;
+    letter-spacing: -.045em;
+}
+
+.about-intro {
+    margin: 14px 0 0;
+    color: var(--about-muted);
+    font-size: clamp(.94rem, 2vw, 1.08rem);
+    line-height: 1.55;
+    text-wrap: balance;
+}
+
+.about-interests {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 16px 0 0;
+    padding: 0;
+    color: var(--about-muted);
+    font-size: .92rem;
+}
+
+.about-interests li {
+    padding: 2px 9px;
+    border-radius: 5px;
+    background: var(--about-tint);
+    white-space: nowrap;
+}
+
+.about-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 16px;
+    margin-top: 18px;
+    padding-top: 10px;
+    border-top: 1px solid var(--about-border);
+}
+
+.about-links a {
+    display: inline-flex;
+    min-height: 36px;
+    align-items: center;
+    gap: 6px;
+    border-radius: 4px;
+    color: var(--about-accent);
+    font-size: .92rem;
+    font-weight: 600;
+}
+
+.about-links a:hover { text-decoration: underline; }
+
+.about-links a:focus-visible {
+    outline: 2px solid var(--about-focus);
+    outline-offset: 3px;
+}
+
+.about-location-map { grid-area: map; min-width: 0; }
+
+.about-location-map h2 {
+    margin: 0 0 12px;
+    color: var(--about-ink);
+    font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.about-map-plot {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--about-border);
+    border-radius: 16px;
+    background: var(--about-water);
+}
+
+.about-map-plot svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.about-map-land { fill: var(--about-land); }
+.about-map-rivers { fill: none; stroke: var(--about-river); stroke-width: 1; opacity: .65; }
+
+.about-map-pin {
+    position: absolute;
+    top: var(--pin-y);
+    left: var(--pin-x);
+    display: grid;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--about-ink);
+    cursor: pointer;
+    translate: -50% -50%;
+}
+
+.about-map-dot {
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--about-panel);
+    border-radius: 50%;
+    background: var(--about-accent);
+    box-shadow: 0 0 0 1px var(--about-accent);
+}
+
+.about-map-pin[aria-pressed='true'] { z-index: 1; }
+.about-map-pin[aria-pressed='true'] .about-map-dot {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--about-accent) 34%, transparent);
+}
+
+.about-map-label {
+    position: absolute;
+    left: calc(50% + 11px);
+    padding: 1px 4px;
+    border-radius: 4px;
+    background: var(--about-panel);
+    font-size: .78rem;
+    font-weight: 600;
+    line-height: 1.25;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.about-map-credit {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--about-panel);
+    color: var(--about-muted);
+    font-size: .72rem;
+}
+
+.about-map-credit a { color: inherit; }
+
+.about-city-gallery { grid-area: album; min-width: 0; }
+
+.about-city-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.about-city-list button {
+    min-height: 34px;
+    padding: 4px 9px;
+    border: 1px solid var(--about-border);
+    border-radius: 6px;
+    background: var(--about-panel);
+    color: var(--about-ink);
+    font-size: .86rem;
+    cursor: pointer;
+}
+
+.about-city-list button[aria-pressed='true'] {
+    border-color: var(--about-accent);
+    background: var(--about-tint);
+    color: var(--about-accent);
+}
+
+.about-city-album h2 {
+    margin: 0 0 10px;
+    color: var(--about-ink);
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.about-city-album h2 span {
+    color: var(--about-muted);
+    font-size: .88rem;
+    font-weight: 400;
+}
+
+.about-city-photos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+}
+
+.about-city-photo {
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--about-tint);
+    cursor: zoom-in;
+}
+
+.about-city-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.about-city-photo:focus-visible,
+.about-city-list button:focus-visible,
+.about-map-pin:focus-visible {
+    outline: 2px solid var(--about-focus);
+    outline-offset: 3px;
+}
+
+.about-gallery-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.about-photo-dialog {
+    --photo-dialog-gutter: clamp(12px, 3vw, 28px);
+    position: fixed;
+    inset: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: var(--photo-dialog-gutter);
+    border: 0;
+    background: transparent;
+}
+
+.about-photo-dialog[open] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    place-items: center;
+}
+
+.about-photo-dialog::backdrop { background: rgb(8 13 20 / 92%); }
+
+.about-photo-dialog-content {
+    position: relative;
+    display: grid;
+    min-width: 60px;
+    min-height: 60px;
+    max-width: 100%;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #101721;
+}
+
+.about-photo-dialog img {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100dvh - 2 * var(--photo-dialog-gutter));
+    object-fit: contain;
+}
+
+.about-photo-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: grid;
+    width: 44px;
+    height: 44px;
+    padding: 0 0 3px;
+    place-items: center;
+    border: 1px solid rgb(255 255 255 / 50%);
+    border-radius: 50%;
+    background: rgb(15 23 36 / 85%);
+    color: white;
+    font-size: 1.7rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.about-photo-close:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+
+@media (min-width: 800px) {
+    .about-page:has(> .about-location-map) {
+        grid-template-areas: 'bio map' 'album map';
+        grid-template-columns: minmax(280px, .9fr) minmax(0, 1.6fr);
+        grid-template-rows: auto 1fr;
+    }
+}
+
+@media (max-width: 799px) {
+    .about-page { width: min(100% - 28px, 560px); }
+    .about-map-pin:not([aria-pressed='true']):not(:focus-visible) .about-map-label { display: none; }
+}
+
+@media (pointer: coarse) { .about-city-list button { min-height: 44px; } }
