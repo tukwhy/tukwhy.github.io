@@ -147,14 +147,18 @@ $(function () {
     }
 
     	
-	$(".nav-menu>li").hover(function(){
-		$(this).children('ul').stop(true,true).show();
-		 $(this).addClass('nav-show').siblings('li').removeClass('nav-show');
-		
-	},function(){
-		$(this).children('ul').stop(true,true).hide();
-		$('.nav-item.nav-show').removeClass('nav-show');
-	})
+    $(document).on('click', function (event) {
+        $('.nav-dropdown[open]').each(function () {
+            if (!this.contains(event.target)) this.open = false;
+        });
+    });
+
+    $('.nav-dropdown').on('keydown', function (event) {
+        if (event.key === 'Escape' && this.open) {
+            this.open = false;
+            this.querySelector('summary').focus();
+        }
+    });
 	
     $('.m-nav-item>a').on('click',function(){
             if ($(this).next('ul').css('display') == "none") {

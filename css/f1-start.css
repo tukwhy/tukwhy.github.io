@@ -1,0 +1,184 @@
+.f1-start {
+    --race-red: #ff4d4b;
+    --race-text: #f3f5fa;
+    --race-muted: #a8b3c4;
+    --race-line: #364253;
+    min-height: calc(100vh - 64px);
+    padding: clamp(28px, 7vh, 78px) 16px 44px;
+    color: var(--race-text);
+    background: radial-gradient(ellipse at 50% 0%, #242e3e 0%, #111823 58%, #0d131c 100%);
+}
+
+.f1-start-shell {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+}
+
+.f1-start-heading h1 {
+    margin: 0;
+    color: var(--race-text);
+    font-size: clamp(1.75rem, 5vw, 3.35rem);
+    line-height: 1.22;
+    font-weight: 800;
+    letter-spacing: -.025em;
+}
+
+.f1-start-heading h1 span {
+    color: var(--race-red);
+}
+
+.f1-start-heading p {
+    margin: .75rem 0 1.5rem;
+    color: var(--race-muted);
+    line-height: 1.65;
+}
+
+.f1-start-game {
+    display: grid;
+    gap: 12px;
+}
+
+.f1-start-pad {
+    box-sizing: border-box;
+    display: grid;
+    justify-items: center;
+    gap: clamp(18px, 4vw, 31px);
+    width: 100%;
+    padding: clamp(24px, 5vw, 39px) 16px;
+    border: 1px solid var(--race-line);
+    border-radius: 14px;
+    color: var(--race-text);
+    background: linear-gradient(155deg, #232c3a, #191f2b 58%, #141b26);
+    box-shadow: 0 14px 36px #070b1055;
+    cursor: pointer;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.f1-start-pad:hover,
+.f1-start-pad:focus {
+    background: linear-gradient(155deg, #283243, #1b2330 58%, #151e2b);
+}
+
+.f1-start-pad:focus-visible,
+.f1-start-source a:focus-visible {
+    outline: 2px solid #bee0ff;
+    outline-offset: 3px;
+}
+
+.f1-start-lights {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(6px, 2vw, 16px);
+    width: 100%;
+    max-width: 490px;
+    padding: clamp(8px, 2vw, 15px);
+    border: 1px solid #384252;
+    border-radius: 11px;
+    background: #101620;
+    box-shadow: inset 0 1px 8px #05070ba8;
+}
+
+.f1-start-light {
+    aspect-ratio: 1;
+    border: clamp(2px, .45vw, 5px) solid #313947;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50% 34%, #392833 0%, #221b27 66%, #171720 100%);
+    box-shadow: inset 0 0 8px #09090bb0;
+}
+
+.f1-start-light.is-lit {
+    border-color: #993635;
+    background: radial-gradient(circle at 48% 36%, #ff9c8a 0%, #ff4d4b 45%, #dd171c 78%);
+    box-shadow: 0 0 17px #ff343f95, inset 0 -3px 7px #a01826;
+}
+
+.f1-start-action {
+    display: grid;
+    place-items: center;
+    min-width: min(100%, 11em);
+    min-height: 44px;
+    padding-inline: 14px;
+    border-radius: 7px;
+    color: #18141a;
+    background: #ff6963;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.f1-start-game[data-state="waiting"] .f1-start-action {
+    color: var(--race-muted);
+    background: #111823;
+}
+
+.f1-start-game[data-state="go"] .f1-start-pad {
+    border-color: #72e1b2;
+}
+
+.f1-start-game[data-state="go"] .f1-start-action {
+    background: #72e1b2;
+}
+
+.f1-start-scores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.f1-start-score {
+    padding: 13px clamp(10px, 4vw, 24px);
+    border: 1px solid var(--race-line);
+    border-radius: 9px;
+    background: #171f2c;
+}
+
+.f1-start-score-player {
+    background: #1c2534;
+}
+
+.f1-start-score-label,
+.f1-start-unit {
+    color: var(--race-muted);
+    font-size: .87rem;
+}
+
+.f1-start-time {
+    color: var(--race-text);
+    font-family: "Bahnschrift", ui-monospace, "Cascadia Mono", monospace;
+    font-size: clamp(1.6rem, 5vw, 2.8rem);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.08;
+}
+
+.f1-start-status {
+    min-height: 1.5em;
+    margin: 0;
+    color: var(--race-text);
+    text-align: center;
+    font-weight: 700;
+}
+
+.f1-start-game[data-state="matched"] .f1-start-status {
+    color: #72e1b2;
+}
+
+.f1-start-game[data-state="jump"] .f1-start-status {
+    color: #ff9b95;
+}
+
+.f1-start-source {
+    margin: 0;
+    color: var(--race-muted);
+    text-align: center;
+    font-size: .85rem;
+    line-height: 1.65;
+}
+
+.f1-start-source a {
+    color: #c4dbf5;
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}

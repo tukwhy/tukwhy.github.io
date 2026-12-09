@@ -77,8 +77,11 @@ body.DarkMode blockquote {
     border-left: 5px solid #42b983 !important;
     color: rgba(255, 255, 255, 0.6);
 }
-body.DarkMode .nav-menu li .sub-nav li a {
-    color: rgba(255, 255, 255, 0.6) !important;
+body.DarkMode .nav-dropdown .sub-nav {
+    background: #243142;
+}
+body.DarkMode .nav-dropdown .sub-nav a {
+    color: #f1f5f9;
 }
 body.DarkMode th td li {
     color: rgba(255, 255, 255, 0.6) !important;
@@ -153,10 +156,7 @@ body.DarkMode #thisTime,
 body.DarkMode .card-image-V .box-content .title {
     color: #8a2be2;
 }
-body.DarkMode header .menus_item_child:before {
-    border-color: transparent transparent rgba(45, 42, 52, 0.8);
-}
-body.DarkMode #searchModal, .DarkMode .h-color, .DarkMode header .menus_item_child {
+body.DarkMode #searchModal, .DarkMode .h-color {
     background: rgba(45, 42, 52, 0.8);
 }
 body.DarkMode .card-content p > code,
