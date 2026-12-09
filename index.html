@@ -7,7 +7,7 @@
     <meta name="keywords" content="Can U C it?">
     <meta name="description" content="tukwhy&#39;s blog">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="renderer" content="webkit|ie-stand|ie-comp">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="format-detection" content="telephone=no">
@@ -91,10 +91,10 @@
 
     <script src="/libs/jquery/jquery-3.6.0.min.js"></script>
 
-<meta name="generator" content="Hexo 8.0.0"><link rel="alternate" href="/atom.xml" title="Can U C it?" type="application/atom+xml">
-<link rel="alternate" href="/rss.xml" title="Can U C it?" type="application/rss+xml">
-
+<meta name="generator" content="Hexo 8.0.0">
 <style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
+<link rel="alternate" href="/atom.xml" title="Can U C it?" type="application/atom+xml">
+<link rel="alternate" href="/rss.xml" title="Can U C it?" type="application/rss+xml">
 </head>
 
 
@@ -107,14 +107,14 @@
             <div class="brand-logo">
                 <a href="/" class="waves-effect waves-light">
                     
-                    <img src="/medias/logo.png" class="logo-img" alt="LOGO">
+                    <img src="/medias/logo.png" class="logo-img" alt="">
                     
                     <span class="logo-span">Can U C it?</span>
                 </a>
             </div>
             
 
-<a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse"><i class="fas fa-bars"></i></a>
+<a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse" aria-label="主导航"><i class="fas fa-bars" aria-hidden="true"></i></a>
 <ul class="right nav-menu">
   
   <li class="hide-on-med-and-down nav-item">
@@ -197,12 +197,12 @@
   </li>
   
   <li>
-    <a href="#searchModal" class="modal-trigger waves-effect waves-light">
+    <a href="#searchModal" class="modal-trigger waves-effect waves-light" aria-label="搜索">
       <i id="searchIcon" class="fas fa-search" title="搜索" style="zoom: 0.85;"></i>
     </a>
   </li>
   <li>
-    <a href="javascript:;" class="waves-effect waves-light" onclick="switchNightMode()" title="深色/浅色模式" >
+    <a href="javascript:;" class="waves-effect waves-light" onclick="switchNightMode()" title="深色/浅色模式" aria-label="切换深色或浅色模式">
       <i id="sum-moon-icon" class="fas fa-sun" style="zoom: 0.85;"></i>
     </a>
   </li>
@@ -392,10 +392,60 @@
         </div>
 
         
+        <section class="landing-featured" aria-labelledby="landing-featured-title">
+            <h2 id="landing-featured-title">从这里读起</h2>
+            <ul>
+                
+                <li>
+                    <a class="landing-article landing-panel" href="/dse1/">
+                        
+<img class="post-thumbnail" src="/medias/featureimages/13.jpg" alt="" loading="eager" decoding="async">
+
+                        <span class="landing-article-copy">
+                            <span class="landing-featured-title">数字系统I实验生存指南</span>
+                            <span class="landing-featured-description">从 Multisim 环境配置到秒表、锁相环的实验记录。</span>
+                        </span>
+                        <span class="landing-article-arrow" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                
+                <li>
+                    <a class="landing-article landing-panel" href="/photography/">
+                        
+<img class="post-thumbnail" src="https://images.pexels.com/photos/10900767/pexels-photo-10900767.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="" loading="eager" decoding="async">
+
+                        <span class="landing-article-copy">
+                            <span class="landing-featured-title">还拍吗</span>
+                            <span class="landing-featured-description">从很少发照片这件事，想想自己为什么还在拍。</span>
+                        </span>
+                        <span class="landing-article-arrow" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                
+            </ul>
+        </section>
+        
+
+        <div class="landing-side">
+            <section class="landing-logbook landing-panel" aria-labelledby="landing-logbook-title">
+                <h2 id="landing-logbook-title">BA4UHT · 通联日志</h2>
+                <p>按呼号、日期、频率或模式查找电台通联记录。</p>
+                <div class="landing-logbook-actions">
+                    <a class="blog-button" href="/qsl/">查通联 <span aria-hidden="true">→</span></a>
+                    
+                    <span>最近通联 <time datetime="2026-12-04">2026-12-04</time></span>
+                    
+                </div>
+            </section>
+
+            
+        </div>
+
+
         <section class="landing-contact landing-panel" aria-labelledby="landing-contact-title">
             <h2 id="landing-contact-title">联系与订阅</h2>
             <div class="landing-social-links">
-                
+
 
     <a href="https://github.com/tukwhy" class="tooltipped" target="_blank" rel="noopener" aria-label="GitHub"
        data-tooltip="访问我的 GitHub" data-position="top" data-delay="50">
@@ -425,57 +475,7 @@
 
             </div>
         </section>
-        
 
-        
-        <section class="landing-featured" aria-labelledby="landing-featured-title">
-            <h2 id="landing-featured-title">从这里读起</h2>
-            <ul>
-                
-                <li>
-                    <a class="landing-article landing-panel" href="/dse1/">
-                        
-<img class="post-thumbnail" src="/medias/featureimages/13.jpg" alt="" loading="lazy" decoding="async">
-
-                        <span class="landing-article-copy">
-                            <span class="landing-featured-title">数字系统I实验生存指南</span>
-                            <span class="landing-featured-description">从 Multisim 环境配置到秒表、锁相环的实验记录。</span>
-                        </span>
-                        <span class="landing-article-arrow" aria-hidden="true">→</span>
-                    </a>
-                </li>
-                
-                <li>
-                    <a class="landing-article landing-panel" href="/photography/">
-                        
-<img class="post-thumbnail" src="https://images.pexels.com/photos/10900767/pexels-photo-10900767.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="" loading="lazy" decoding="async">
-
-                        <span class="landing-article-copy">
-                            <span class="landing-featured-title">还拍吗</span>
-                            <span class="landing-featured-description">从很少发照片这件事，想想自己为什么还在拍。</span>
-                        </span>
-                        <span class="landing-article-arrow" aria-hidden="true">→</span>
-                    </a>
-                </li>
-                
-            </ul>
-        </section>
-        
-
-        <div class="landing-side">
-            <section class="landing-logbook landing-panel" aria-labelledby="landing-logbook-title">
-                <h2 id="landing-logbook-title">BA4UHT · 通联日志</h2>
-                <p>按呼号、日期、频率或模式查找电台通联记录。</p>
-                <div class="landing-logbook-actions">
-                    <a class="blog-button" href="/qsl/">查通联 <span aria-hidden="true">→</span></a>
-                    
-                    <span>最近通联 <time datetime="2026-12-04">2026-12-04</time></span>
-                    
-                </div>
-            </section>
-
-            
-        </div>
     </main>
     <footer class="container landing-footer">
         <span>© 2025–2026 tukwhy</span>
