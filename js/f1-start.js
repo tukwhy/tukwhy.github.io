@@ -3,13 +3,13 @@
 
     const game = document.querySelector('.f1-start-game');
     const pad = game.querySelector('.f1-start-pad');
-    const lights = [...pad.querySelectorAll('.f1-start-light')];
+    const lightColumns = [...pad.querySelectorAll('.f1-start-light-column')];
     const action = pad.querySelector('.f1-start-action');
     const playerTime = game.querySelector('.f1-start-score-player .f1-start-time');
     const status = game.querySelector('.f1-start-status');
     const benchmark = Number(document.getElementById('f1-start-benchmark').textContent);
 
-    let lightsOn = 0;
+    let columnsOn = 0;
     let lightsOutAt = null;
     let timer;
     let frame;
@@ -20,13 +20,13 @@
     }
 
     function showLights(count) {
-        lightsOn = count;
-        lights.forEach((light, index) => light.classList.toggle('is-lit', index < count));
+        columnsOn = count;
+        lightColumns.forEach((column, index) => column.classList.toggle('is-lit', index < count));
     }
 
     function advanceLights() {
-        showLights(lightsOn + 1);
-        if (lightsOn < lights.length) {
+        showLights(columnsOn + 1);
+        if (columnsOn < lightColumns.length) {
             timer = setTimeout(advanceLights, 1000);
             return;
         }
@@ -35,7 +35,7 @@
             // Switch off the lights on the browser's next rendering frame.
             frame = requestAnimationFrame(() => {
                 showLights(0);
-                setState('go', '起步！');
+                setState('go', '起步');
                 lightsOutAt = performance.now();
             });
         }, 400 + Math.random() * 2400);
@@ -52,7 +52,7 @@
     function activate(inputAt = performance.now()) {
         const state = game.dataset.state;
         if (state === 'waiting' || (state === 'go' && inputAt < lightsOutAt)) {
-            finishRound('jump', '抢跑！等五盏红灯全部熄灭再起步。');
+            finishRound('jump', '抢跑！等五列红灯全部熄灭再起步。');
             return;
         }
 
@@ -71,7 +71,7 @@
         playerTime.textContent = '—';
         status.textContent = '';
         lightsOutAt = null;
-        setState('waiting', '等待灭灯');
+        setState('waiting', '起步');
         timer = setTimeout(advanceLights, 750);
     }
 

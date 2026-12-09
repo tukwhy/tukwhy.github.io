@@ -71,28 +71,42 @@
 .f1-start-lights {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: clamp(6px, 2vw, 16px);
+    gap: clamp(5px, 1.8vw, 12px);
     width: 100%;
-    max-width: 490px;
-    padding: clamp(8px, 2vw, 15px);
-    border: 1px solid #384252;
-    border-radius: 11px;
-    background: #101620;
-    box-shadow: inset 0 1px 8px #05070ba8;
+    max-width: 390px;
+    padding: clamp(7px, 1.5vw, 12px);
+    border: 1px solid #3c4656;
+    border-radius: 9px;
+    background: linear-gradient(#202733 0 12px, #101620 12px);
+    box-shadow: inset 0 1px 6px #06080ca8;
+}
+
+.f1-start-light-column {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(4px, 1vw, 7px);
+    padding: clamp(4px, 1.3vw, 8px);
+    border: 1px solid #3a4350;
+    border-radius: 6px;
+    background: linear-gradient(110deg, #272e38, #171c25 50%, #141821);
+    box-shadow: 0 2px 5px #06080ca8;
 }
 
 .f1-start-light {
     aspect-ratio: 1;
-    border: clamp(2px, .45vw, 5px) solid #313947;
+    border: clamp(2px, .3vw, 4px) solid #363e4b;
     border-radius: 50%;
-    background: radial-gradient(circle at 50% 34%, #392833 0%, #221b27 66%, #171720 100%);
-    box-shadow: inset 0 0 8px #09090bb0;
+    background-image: radial-gradient(circle, #7f8b9c50 16%, transparent 35%),
+                      radial-gradient(circle at 50% 32%, #2c333e, #11151c 78%);
+    background-size: 4px 4px, 100% 100%;
+    box-shadow: inset 0 0 6px #07080bc0;
 }
 
-.f1-start-light.is-lit {
-    border-color: #993635;
-    background: radial-gradient(circle at 48% 36%, #ff9c8a 0%, #ff4d4b 45%, #dd171c 78%);
-    box-shadow: 0 0 17px #ff343f95, inset 0 -3px 7px #a01826;
+.f1-start-light-column.is-lit .f1-start-light--red {
+    border-color: #9f3437;
+    background-image: radial-gradient(circle, #ffd2bf 14%, #ff8e75 23%, transparent 39%),
+                      radial-gradient(circle at 48% 36%, #ff6052 0%, #ef292a 52%, #c50d17 86%);
+    box-shadow: 0 0 12px #ff343f95, inset 0 -2px 5px #a01826;
 }
 
 .f1-start-action {
@@ -108,17 +122,9 @@
     line-height: 1.25;
 }
 
-.f1-start-game[data-state="waiting"] .f1-start-action {
+.f1-start-game:is([data-state="waiting"], [data-state="go"]) .f1-start-action {
     color: var(--race-muted);
     background: #111823;
-}
-
-.f1-start-game[data-state="go"] .f1-start-pad {
-    border-color: #72e1b2;
-}
-
-.f1-start-game[data-state="go"] .f1-start-action {
-    background: #72e1b2;
 }
 
 .f1-start-scores {

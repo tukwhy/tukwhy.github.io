@@ -5,7 +5,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="keywords" content="F1 起步反应测试, Can U C it?">
-    <meta name="description" content="等五盏红灯一起熄灭，立刻起步。看看你和维斯塔潘的成绩差多少。">
+    <meta name="description" content="等五列红灯一起熄灭，立刻起步。看看你和维斯塔潘的成绩差多少。">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <meta name="renderer" content="webkit|ie-stand|ie-comp">
@@ -339,28 +339,53 @@
 
 </header>
 
-    <link rel="stylesheet" href="/css/f1-start.css">
+    <link rel="stylesheet" href="/css/f1-start.css?v=2">
 
 <main class="f1-start" aria-labelledby="f1-start-title">
     <div class="f1-start-shell">
         <header class="f1-start-heading">
             <h1 id="f1-start-title">F1 起步<span>反应测试</span></h1>
-            <p id="f1-start-instructions">等五盏红灯全部熄灭，立刻点击或按空格。灯灭前按下算抢跑。</p>
+            <p id="f1-start-instructions">五列红灯依次亮起。等红灯全部熄灭，立刻点击或按空格。灯灭前按下算抢跑。</p>
         </header>
 
         <section class="f1-start-game" aria-label="起步测试">
             <button class="f1-start-pad" type="button" aria-describedby="f1-start-instructions" disabled>
                 <span class="f1-start-lights" aria-hidden="true">
                     
-                    <span class="f1-start-light"></span>
+                    <span class="f1-start-light-column">
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                    </span>
                     
-                    <span class="f1-start-light"></span>
+                    <span class="f1-start-light-column">
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                    </span>
                     
-                    <span class="f1-start-light"></span>
+                    <span class="f1-start-light-column">
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                    </span>
                     
-                    <span class="f1-start-light"></span>
+                    <span class="f1-start-light-column">
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                    </span>
                     
-                    <span class="f1-start-light"></span>
+                    <span class="f1-start-light-column">
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                        <span class="f1-start-light f1-start-light--red"></span>
+                    </span>
                     
                 </span>
                 <span class="f1-start-action">开始测试</span>
@@ -384,7 +409,7 @@
     </div>
 </main>
 
-<script src="/js/f1-start.js" defer></script>
+<script src="/js/f1-start.js?v=2" defer></script>
 
 
     
