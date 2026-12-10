@@ -239,6 +239,7 @@ body.home-cover-page.DarkMode {
 
 .landing-contact,
 .landing-logbook,
+.landing-clubs,
 .landing-games {
     padding: 16px 18px;
 }
@@ -327,10 +328,40 @@ body.home-cover-page.DarkMode {
 }
 
 .landing-featured ul,
+.landing-clubs ul,
 .landing-games ul {
     display: grid;
     gap: 8px;
     margin: 8px 0 0;
+}
+
+.blog-index .landing-club-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 7px 10px;
+    border: 1px solid var(--blog-border);
+    border-radius: 8px;
+    color: var(--blog-ink);
+    line-height: 1.4;
+}
+
+.blog-index .landing-club-link:hover {
+    background: var(--blog-tint);
+}
+
+.landing-club-description {
+    display: block;
+    margin-top: 2px;
+    color: var(--blog-muted);
+    font-size: .88rem;
+}
+
+.landing-club-arrow {
+    color: var(--blog-link);
+    font-size: 1rem;
 }
 
 .blog-index .landing-article {
