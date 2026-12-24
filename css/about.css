@@ -260,23 +260,25 @@ body.DarkMode .about-page {
 
 .about-city-photos {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
     gap: 12px;
 }
 
 .about-city-photo {
+    grid-column: 1 / -1;
     overflow: hidden;
     border-radius: 8px;
     background: var(--about-tint);
     cursor: zoom-in;
 }
 
+.about-city-photo.is-paired { grid-column: auto; }
+
 .about-city-photo img {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
 }
 
 .about-city-photo:focus-visible,
