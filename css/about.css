@@ -133,29 +133,42 @@ body.DarkMode .about-page {
     outline-offset: 3px;
 }
 
-.about-location-map { grid-area: map; min-width: 0; }
+.about-location-map {
+    position: relative;
+    grid-area: map;
+    min-width: 0;
+    align-self: stretch;
+    overflow: hidden;
+    border: 1px solid var(--about-border);
+    border-radius: 16px;
+    background: var(--about-water);
+}
 
 .about-location-map h2 {
-    margin: 0 0 12px;
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    z-index: 1;
+    margin: 0;
     color: var(--about-ink);
-    font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+    font-size: clamp(1.05rem, 1.8vw, 1.3rem);
     font-weight: 700;
     line-height: 1.2;
+    pointer-events: none;
 }
 
 .about-map-plot {
     position: relative;
-    overflow: hidden;
-    aspect-ratio: 4 / 3;
-    border: 1px solid var(--about-border);
-    border-radius: 16px;
-    background: var(--about-water);
+    top: 50%;
+    translate: 0 -50%;
+    aspect-ratio: var(--map-aspect);
 }
 
 .about-map-plot svg {
     display: block;
     width: 100%;
     height: 100%;
+    overflow: visible;
 }
 
 .about-map-land { fill: var(--about-land); }
@@ -187,14 +200,16 @@ body.DarkMode .about-page {
     box-shadow: 0 0 0 1px var(--about-accent);
 }
 
-.about-map-pin[aria-pressed='true'] { z-index: 1; }
+.about-map-pin[aria-pressed='true'] { z-index: 2; }
+.about-map-pin:is(:hover, :focus-visible) { z-index: 3; }
 .about-map-pin[aria-pressed='true'] .about-map-dot {
     box-shadow: 0 0 0 5px color-mix(in srgb, var(--about-accent) 34%, transparent);
 }
 
 .about-map-label {
     position: absolute;
-    left: calc(50% + 11px);
+    display: none;
+    bottom: 100%;
     padding: 1px 4px;
     border-radius: 4px;
     background: var(--about-panel);
@@ -204,6 +219,9 @@ body.DarkMode .about-page {
     pointer-events: none;
     white-space: nowrap;
 }
+
+.about-map-label.is-below { top: 100%; bottom: auto; }
+.about-map-pin:is([aria-pressed='true'], :hover, :focus-visible) .about-map-label { display: block; }
 
 .about-map-credit {
     position: absolute;
@@ -218,16 +236,38 @@ body.DarkMode .about-page {
 
 .about-map-credit a { color: inherit; }
 
-.about-city-gallery { grid-area: album; min-width: 0; }
-
-.about-city-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-bottom: 14px;
+.about-city-gallery {
+    grid-area: album;
+    min-width: 0;
+    scroll-margin-top: 72px;
+    padding: clamp(12px, 1.8vw, 20px);
 }
 
-.about-city-list button {
+.about-album-toolbar,
+.about-album-controls,
+.about-album-pager:not([hidden]),
+.about-city-list {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.about-album-toolbar {
+    position: sticky;
+    top: 64px;
+    z-index: 4;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-top: -10px;
+    padding-block: 10px 14px;
+    background: var(--about-panel);
+}
+
+.about-city-list { flex-wrap: wrap; }
+
+.about-city-list button,
+.about-album-pager button {
     min-height: 34px;
     padding: 4px 9px;
     border: 1px solid var(--about-border);
@@ -238,42 +278,56 @@ body.DarkMode .about-page {
     cursor: pointer;
 }
 
-.about-city-list button[aria-pressed='true'] {
+.about-city-list button[aria-pressed='true'],
+.about-city-list button:hover,
+.about-album-pager button:not(:disabled):hover {
     border-color: var(--about-accent);
     background: var(--about-tint);
     color: var(--about-accent);
 }
 
-.about-city-album h2 {
-    margin: 0 0 10px;
-    color: var(--about-ink);
-    font-size: 1.12rem;
-    font-weight: 700;
-    line-height: 1.3;
-}
-
-.about-city-album h2 span {
+.about-album-controls {
+    gap: 16px;
+    margin-left: auto;
     color: var(--about-muted);
     font-size: .88rem;
-    font-weight: 400;
+    font-variant-numeric: tabular-nums;
 }
 
-.about-city-photos {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
-    gap: 12px;
+.about-album-pager button {
+    width: 34px;
+    padding: 0 0 3px;
+    font-size: 1.55rem;
+    line-height: 1;
 }
+
+.about-album-pager button:disabled { opacity: .38; cursor: default; }
+.about-album-pager span { min-width: 48px; text-align: center; }
+
+.about-city-photos,
+.about-photo-row {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+}
+
+.about-city-photos { flex-wrap: wrap; }
+.about-photo-row { flex: 0 0 100%; min-width: 0; }
 
 .about-city-photo {
-    grid-column: 1 / -1;
+    /* Proportional widths give every photo on the line the same height. */
+    flex: var(--ratio) 1 calc(160px * var(--ratio));
+    min-width: 0;
+    max-width: calc(310px * var(--ratio));
+    scroll-margin-top: 145px;
     overflow: hidden;
     border-radius: 8px;
     background: var(--about-tint);
     cursor: zoom-in;
 }
 
-.about-city-photo.is-paired { grid-column: auto; }
+.about-city-photos.is-small .about-city-photo { max-width: calc(380px * var(--ratio)); }
 
 .about-city-photo img {
     display: block;
@@ -282,6 +336,7 @@ body.DarkMode .about-page {
 }
 
 .about-city-photo:focus-visible,
+.about-album-pager button:focus-visible,
 .about-city-list button:focus-visible,
 .about-map-pin:focus-visible {
     outline: 2px solid var(--about-focus);
@@ -297,8 +352,10 @@ body.DarkMode .about-page {
     white-space: nowrap;
 }
 
+html:has(.about-photo-dialog[open]) { overflow: hidden; }
+
 .about-photo-dialog {
-    --photo-dialog-gutter: clamp(12px, 3vw, 28px);
+    --photo-dialog-gutter: 60px;
     position: fixed;
     inset: 0;
     box-sizing: border-box;
@@ -307,7 +364,7 @@ body.DarkMode .about-page {
     max-width: none;
     max-height: none;
     margin: 0;
-    padding: var(--photo-dialog-gutter);
+    padding: var(--photo-dialog-gutter) clamp(10px, 2vw, 28px);
     border: 0;
     background: transparent;
 }
@@ -340,10 +397,19 @@ body.DarkMode .about-page {
     object-fit: contain;
 }
 
-.about-photo-close {
+.about-photo-navigation:not([hidden]) {
     position: absolute;
-    top: 8px;
-    right: 8px;
+    bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #fff;
+    font-variant-numeric: tabular-nums;
+}
+
+.about-photo-navigation span { min-width: 104px; text-align: center; }
+
+.about-photo-dialog button {
     display: grid;
     width: 44px;
     height: 44px;
@@ -358,19 +424,28 @@ body.DarkMode .about-page {
     cursor: pointer;
 }
 
-.about-photo-close:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.about-photo-close { position: absolute; top: 8px; right: 8px; }
+.about-photo-dialog button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
 
 @media (min-width: 800px) {
     .about-page:has(> .about-location-map) {
-        grid-template-areas: 'bio map' 'album map';
+        grid-template-areas: 'bio map' 'album album';
         grid-template-columns: minmax(280px, .9fr) minmax(0, 1.6fr);
-        grid-template-rows: auto 1fr;
     }
 }
 
 @media (max-width: 799px) {
     .about-page { width: min(100% - 28px, 560px); }
-    .about-map-pin:not([aria-pressed='true']):not(:focus-visible) .about-map-label { display: none; }
+    .about-location-map { min-height: 180px; }
+    .about-album-controls { flex: auto; justify-content: space-between; }
+    .about-city-photos, .about-photo-row { gap: 6px; }
+    .about-city-photo { max-width: calc(240px * var(--ratio)); border-radius: 5px; scroll-margin-top: 235px; }
 }
 
-@media (pointer: coarse) { .about-city-list button { min-height: 44px; } }
+@media (max-width: 600px) { .about-album-toolbar { top: 56px; } }
+@media (max-height: 550px) { .about-album-toolbar { position: static; } }
+
+@media (pointer: coarse) {
+    .about-city-list button, .about-album-pager button { min-height: 44px; }
+    .about-album-pager button { width: 44px; }
+}
